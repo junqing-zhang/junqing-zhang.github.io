@@ -81,4 +81,4 @@ Frame Types
 * [[802.11] Wi-Fi Basic concepts](https://community.nxp.com/t5/Wi-Fi-Bluetooth-802-15-4/802-11-Wi-Fi-Basic-concepts/ta-p/1124409){:target="_blank"}
 
 
-Return to the Main Page of [Wireless Communication Technologies](/resources/wireless/).
+Return to the Main Page of [Wireless Communication Technologies](/resources/wireless/) or [Wi-Fi](/resources/wireless/#wi-fi).

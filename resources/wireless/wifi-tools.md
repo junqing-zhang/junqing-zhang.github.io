@@ -106,4 +106,4 @@ Code Examples:
 
 Check more information at [WireShark page](/resources/wireless/wireshark).
 
-Return to the Main Page of [Wireless Communication Technologies](/resources/wireless/).
+Return to the Main Page of [Wireless Communication Technologies](/resources/wireless/) or [Wi-Fi](/resources/wireless/#wi-fi).

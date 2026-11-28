@@ -124,3 +124,5 @@ The advertised class and calculated PHY rates do **not** represent TCP/UDP appli
 
 ## Acknowledgement
 Some content on this page was prepared or edited with assistance from ChatGPT.
+
+Return to the Main Page of [Wireless Communication Technologies](/resources/wireless/) or [Wi-Fi](/resources/wireless/#wi-fi).
