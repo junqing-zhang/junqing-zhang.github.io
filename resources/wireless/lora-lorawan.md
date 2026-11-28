@@ -61,14 +61,14 @@ For example, if you are using Pycom devices, you can connect the end device by u
 [LoRaWAN® Transceivers](https://www.thethingsnetwork.org/docs/lorawan/transceivers/){:target="_blank"}
 
 ## LoRa Implementation
-## SDR Implementation
+### SDR Implementation
 * [gr-lora](https://github.com/jkadbear/gr-lora){:target="_blank"}
 * [LoRa PHY based on GNU Radio](https://www.epfl.ch/labs/tcl/resources-and-sw/lora-phy/){:target="_blank"}
 * [gr-lora:](https://github.com/rpp0/gr-lora){:target="_blank"} A detailed explanation of the model and algorithm can be found in [External resource](https://robyns.me/docs/robyns2018lora.pdf){:target="_blank"}.
 * [gr-lora:](https://github.com/BastilleResearch/gr-lora){:target="_blank"}. A detailed explanation of the model and algorithm can be found in [GNU Radio resource](https://pubs.gnuradio.org/index.php/grcon/article/view/8){:target="_blank"}. (Yes, both their names are gr-lora)
 * [LoRa in Pothos](https://myriadrf.org/news/lora-modem-limesdr/){:target="_blank"}
 
-## MATLAB Implemetation
+### MATLAB Implemetation
 * [LoRaPHY](https://github.com/jkadbear/LoRaPHY){:target="_blank"} is a complete MATLAB implementation of LoRa physical layer, including baseband modulation, baseband demodulation, encoding and decoding.
 
 ## LoRaWAN
