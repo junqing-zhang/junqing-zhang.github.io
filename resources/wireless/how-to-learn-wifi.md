@@ -158,4 +158,4 @@ Using WireShark to monitor the Wi-Fi tranmissions over the air. Check more infor
 
 
 
-Return to the Main Page of [Wireless Communication Technologies](/resources/wireless/).
+Return to the Main Page of [Wireless Communication Technologies](/resources/wireless/) or [Wi-Fi](/resources/wireless/#wi-fi).

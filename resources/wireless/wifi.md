@@ -1,6 +1,6 @@
 ---
 layout: page
-title: 'Resources for Wi-Fi'
+title: 'Wi-Fi Protocol'
 show_last_updated: true
 permalink: /resources/wireless/wifi/
 categories:
