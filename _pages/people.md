@@ -39,7 +39,6 @@ toc: true
 
 <div class="team-grid" markdown="0">
 {% include person-card.html name="Yixuan Wu" title="Mr" role="PhD Student" period="September 2026 – present" topic="To be confirmed" supervision="Co-supervisor: Dr Huynh Nguyen" %}
-{% include person-card.html name="Senhao Gao" title="Mr" role="PhD Student" period="September 2022 – present" topic="Deep learning powered radio-frequency sensing and device identification" supervision="Co-supervisor: Prof Xiaowei Huang" %}
 {% include person-card.html name="Ningze Yuan" title="Mr" role="PhD Student" period="December 2022 – present" topic="Radio-frequency fingerprint identification" supervision="Co-supervisor: Prof Xiaowei Huang" %}
 </div>
 
@@ -70,6 +69,7 @@ toc: true
 <table class="alumni-table">
   <thead><tr><th scope="col">Name</th><th scope="col">PhD period</th><th scope="col">Thesis / Research topic</th><th scope="col">First position</th></tr></thead>
   <tbody>
+    <tr><th scope="row">Dr Senhao Gao</th><td>September 2022 – December 2026</td><td>Deep learning powered radio-frequency sensing and device identification</td><td></td></tr>
     <tr><th scope="row">Dr Yijia Guo</th><td>November 2021 – January 2026</td><td>Learning-based Physical Layer Authentication for Mobile Wi-Fi Devices<span class="alumni-detail">Co-supervisor: Prof Yao-Win Peter Hong, National Tsing Hua University</span></td><td>Postdoctoral Researcher, University of Liverpool</td></tr>
     <tr><th scope="row"><a href="https://skylarddd.github.io/">Dr Jie Ma</a></th><td>July 2021 – August 2025</td><td>Device Authentication Based on Deep Learning and Radio Frequency Fingerprint<span class="alumni-detail">Co-supervisor: Prof Alan Marshall</span></td><td>Postdoctoral Researcher, University of Liverpool</td></tr>
     <tr><th scope="row"><a href="https://guolin-yin.github.io/">Dr Guolin Yin</a></th><td>September 2020 – July 2024</td><td>Deep Learning Powered Wi-Fi Sensing<span class="alumni-detail">Co-supervisors: Dr Xinping Yi and Prof Alan Marshall</span></td><td>Postdoctoral Researcher, University of Liverpool</td></tr>
