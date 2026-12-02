@@ -70,7 +70,7 @@ Workshop co-chair roles across the following series.
 * IEEE INFOCOM 2025, 2026, 2027
 * IEEE International Conference on Mobile Ad-Hoc and Smart Systems (IEEE MASS) 2025, 2026
 * IEEE Conference on Communications and Network Security (IEEE CNS) 2025, 2026
-* ACM WiSec 2026
+* ACM WiSec 2026, 2027
 
 <details class="activities-history" markdown="1">
 <summary>Earlier TPC service (2016–2022)</summary>
