@@ -25,7 +25,7 @@ Our group is equipped with advanced testbeds and experimental facilities, enabli
 | [USRP   B205mini](https://www.ettus.com/all-products/usrp-b205mini-i/){:target="_blank"}                                                                                          | 70 MHz to 6 GHz  | 56 MHz       | 12 bits      | 61.44 MSPS  | 1           | 1           | Full   | AD9364     |
 | [USRP   B206mini](https://www.ettus.com/all-products/usrp-b206mini-i/){:target="_blank"}                                                                                          | 70 MHz to 6 GHz  | 56 MHz       | 12 bits      | 61.44 MSPS  | 1           | 1           | Full   | AD9364     |
 
-Please visit https://kb.ettus.com/About_USRP_Bandwidths_and_Sampling_Rates for more explanation.
+Please visit [https://kb.ettus.com/About_USRP_Bandwidths_and_Sampling_Rates](https://kb.ettus.com/About_USRP_Bandwidths_and_Sampling_Rates){:target="_blank"} for more explanation.
 
 ## Software-Defined Radio (SDR) 
 
