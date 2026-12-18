@@ -13,6 +13,17 @@ description: "Research funding, projects, awards, and travel grants secured by D
 ## Ongoing Projects
 <div class="funding-projects" markdown="0">
 <article class="section-card funding-project">
+  <h3><a href="{{ '/funding-and-awards/project-epsrc-2026-hasc/' | relative_url }}">Hub for All Spectrum Connectivity (HASC) </a></h3>
+  <dl class="funding-details">
+    <div><dt>Funder</dt><dd>EPSRC</dd></div>
+    <div><dt>Award amount</dt><dd> £17.5 million </dd></div>
+    <div><dt>Dates</dt><dd>1 October 2026 - 30 March 2030</dd></div>
+    <div><dt>Role</dt><dd>Co-Investigator</dd></div>
+  </dl>
+  <p class="funding-partners"><strong>Partners:</strong> Oxford University</p>
+</article>
+
+<article class="section-card funding-project">
   <h3><a href="{{ '/funding-and-awards/project-epsrc-2026-secure-id/' | relative_url }}">NSF ECCS-EPSRC: SecureID: Towards Secure Device Identification Using Radio Frequency Fingerprints</a></h3>
   <dl class="funding-details">
     <div><dt>Funder</dt><dd>EPSRC Lead Agency Agreement with the NSF</dd></div>
