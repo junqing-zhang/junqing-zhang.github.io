@@ -8,7 +8,7 @@ description: "Research funding, projects, awards, and travel grants secured by D
 
 <div class="funding-page" markdown="1">
 
-<p class="funding-highlight"><strong>£1.3 million</strong> research income secured as Principal Investigator</p>
+<p class="funding-highlight"><strong>£2 million</strong> research income secured as Principal Investigator</p>
 
 ## Ongoing Projects
 <div class="funding-projects" markdown="0">
