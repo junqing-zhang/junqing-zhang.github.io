@@ -10,22 +10,7 @@ description: "PhD, postdoctoral fellowship, and visiting researcher opportunitie
 
 I welcome enquiries from prospective PhD students, visiting researchers and postdoctoral fellowship applicants interested in wireless security and sensing. I am part of the Advanced Networks Research Group at the University of Liverpool, and welcome new research directions and interdisciplinary collaborations.
 
-<nav class="opportunities-pathways" aria-label="Explore opportunities">
-  <div class="section-card opportunity-card">
-    <h2><a href="#phd-study">PhD study <span aria-hidden="true">→</span></a></h2>
-    <p>Discuss research interests and supervision throughout the year. Find admissions guidance and funding information below.</p>
-  </div>
-  <div class="section-card opportunity-card">
-    <h2><a href="#visiting-researchers">Visiting researchers <span aria-hidden="true">→</span></a></h2>
-    <p>Explore an academic visit or research collaboration in wireless communications, security and sensing.</p>
-  </div>
-  <div class="section-card opportunity-card">
-    <h2><a href="#postdoctoral-fellowships">Postdoctoral fellowships <span aria-hidden="true">→</span></a></h2>
-    <p>Get in touch about developing a personal fellowship application with Liverpool as your host.</p>
-  </div>
-</nav>
 
-<p class="opportunities-note">Funding and availability vary by route; please see the details below.</p>
 
 <section class="opportunities-interests" aria-labelledby="research-interests" markdown="1">
 
@@ -51,6 +36,23 @@ Physical-layer security, including [key generation from wireless channels]({{ '/
 </div>
 </div>
 </section>
+
+<nav class="opportunities-pathways" aria-label="Explore opportunities">
+  <div class="section-card opportunity-card">
+    <h2><a href="#phd-study">PhD study <span aria-hidden="true">→</span></a></h2>
+    <p>Discuss research interests and supervision throughout the year. Find admissions guidance and funding information below.</p>
+  </div>
+  <div class="section-card opportunity-card">
+    <h2><a href="#visiting-researchers">Visiting researchers <span aria-hidden="true">→</span></a></h2>
+    <p>Explore an academic visit or research collaboration in wireless communications, security and sensing.</p>
+  </div>
+  <div class="section-card opportunity-card">
+    <h2><a href="#postdoctoral-fellowships">Postdoctoral fellowships <span aria-hidden="true">→</span></a></h2>
+    <p>Get in touch about developing a personal fellowship application with Liverpool as your host.</p>
+  </div>
+</nav>
+
+<p class="opportunities-note">Funding and availability vary by route; please see the details below.</p>
 
 <section class="opportunities-section" aria-labelledby="phd-study" markdown="1">
 
@@ -112,7 +114,9 @@ Refer to the official page for application forms and dates for your intended int
 
 I welcome enquiries about academic visits and research collaborations in wireless communications, security and sensing. Please [email me](mailto:{{ site.email }}) with your CV, proposed research topic and intended visit dates. Prospective visiting PhD students should also include academic transcripts.
 
-CSC also offers funding routes for visiting PhD students and visiting scholars. These follow a different application process from full PhD scholarships; please contact me if you are interested. Visiting PhD students should also check the English language guidance above.
+I am afraid that our research group is unable to provide financial support to visiting students.
+
+[Funding for Chinese students:] CSC offers funding routes for visiting PhD students and visiting scholars. These follow a different application process from full PhD scholarships; please contact me if you are interested. Visiting PhD students should also check the English language guidance above.
 
 </section>
 
