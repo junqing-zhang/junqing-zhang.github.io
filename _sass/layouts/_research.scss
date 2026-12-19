@@ -2,21 +2,30 @@
 // Research page — card grid
 // =============================================================
 
+.research-intro {
+  max-width: none;
+}
+
 .research-grid {
-  // Change this value to set a shared maximum width for all research cards.
-  // Use 100% for cards that fill the available content width.
-  --research-card-max-width: 800px;
   display: grid;
   grid-template-columns: minmax(0, 1fr);
   gap: var(--space-6);
+
+  @media (min-width: 48rem) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  @media (min-width: 64rem) {
+    &.research-resources {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+  }
 }
 
 .research-card {
   position: relative;
-  display: block;
-  width: 100%;
-  max-width: var(--research-card-max-width);
-  justify-self: left;
+  display: flex;
+  flex-direction: column;
   background: linear-gradient(
     160deg,
     var(--bg-card) 0%,
@@ -34,12 +43,19 @@
   }
 
   .research-card-link {
-    position: absolute;
-    inset: 0;
-    z-index: 2;
-    border-radius: inherit;
+    margin-top: auto;
+    align-self: flex-start;
 
-    &:focus-visible {
+    // Extend the visible link over the card with a single keyboard stop.
+    &::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      z-index: 2;
+      border-radius: var(--radius-xl);
+    }
+
+    &:focus-visible::after {
       outline: 3px solid var(--color-primary, currentColor);
       outline-offset: -3px;
     }
@@ -60,6 +76,9 @@
   }
 
   .research-body {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
     padding: var(--space-6);
     box-shadow: inset 3px 0 0 var(--accent);
   }
@@ -73,7 +92,7 @@
     text-underline-offset: 0.18em;
     margin-top: 0;
     margin-bottom: var(--space-2);
-    &::after { display: none; }
+    overflow-wrap: anywhere;
   }
 
   .research-desc {
@@ -82,4 +101,15 @@
     line-height: 1.7;
     max-width: none;
   }
+}
+
+.research-resources {
+  .research-body { padding: var(--space-4); }
+  .research-desc { font-size: 1rem; }
+}
+
+.research-note {
+  margin-top: var(--space-6);
+  font-size: 0.875rem;
+  color: var(--text-muted);
 }
