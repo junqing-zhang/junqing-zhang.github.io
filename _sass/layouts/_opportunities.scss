@@ -1,45 +1,72 @@
 // Opportunities: local layout, shared typography and theme tokens.
 .opportunities-page {
-  > p,
+  .opportunities-intro { max-width: none; }
   section > p { max-width: 85ch; }
-
   a { overflow-wrap: anywhere; }
-  h2, h3 { scroll-margin-top: 6rem; }
+  h2, h3, h4 { scroll-margin-top: 6rem; }
+
+  .opportunities-pathways,
+  .opportunities-columns {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--space-4);
+
+    @media (min-width: 48rem) {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: var(--space-6);
+    }
+  }
 
   .opportunities-pathways {
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: var(--space-6);
     margin: var(--space-8) 0 var(--space-4);
+    @media (min-width: 64rem) {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    a {
+      font-family: 'Source Serif 4', Georgia, serif;
+      font-size: 1.25rem;
+      font-weight: 700;
+      line-height: 1.3;
+      margin-bottom: var(--space-4);
+    }
+    p { margin-bottom: 0; }
   }
 
   .opportunity-card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
     min-width: 0;
     margin: 0;
     padding: var(--space-6);
-    h2 { font-size: 1.25rem; }
-    p { margin-bottom: 0; font-size: 0.9375rem; }
-    a { color: var(--accent); }
-  }
+    transition: box-shadow var(--transition-slow), transform var(--transition-slow);
 
-  .opportunities-note {
-    font-size: 0.875rem;
-    color: var(--text-muted);
+    &:hover, &:focus-within {
+      box-shadow: var(--shadow-lg);
+      transform: translateY(-2px);
+    }
+
+    p { font-size: 0.9375rem; }
+    a { align-self: flex-start; max-width: 100%; }
+    a:last-child { margin-top: auto; }
+    a::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      border-radius: var(--radius-xl);
+    }
+    a:focus-visible::after {
+      outline: 3px solid var(--accent);
+      outline-offset: -3px;
+    }
   }
 
   .opportunities-columns {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: var(--space-8);
     > div { min-width: 0; }
-    h3:first-child { margin-top: var(--space-4); }
+    > div:not(.section-card) > h3:first-child { margin-top: var(--space-4); }
+    h3 { overflow-wrap: anywhere; }
     p:last-child { margin-bottom: 0; }
-  }
-
-  .opportunities-interests {
-    margin-top: var(--space-8);
-    padding-bottom: var(--space-8);
-    border-bottom: 1px solid var(--border-color);
   }
 
   .opportunities-section {
@@ -55,7 +82,9 @@
     background: var(--accent-light);
     border-left: 3px solid var(--accent);
     padding: var(--space-6);
-    p { margin-bottom: 0; }
+    p, li { max-width: none; }
+    ul { margin-bottom: 0; }
+    h2 { font-size: 1.25rem; margin-bottom: var(--space-2); }
   }
 
   .opportunities-steps {
@@ -64,10 +93,5 @@
     li::marker { color: var(--accent); font-weight: 700; }
   }
 
-  .btn-pill { text-transform: none; letter-spacing: normal; font-size: 0.875rem; }
-
-  @media (max-width: 800px) {
-    .opportunities-pathways,
-    .opportunities-columns { grid-template-columns: minmax(0, 1fr); gap: var(--space-4); }
-  }
+  .btn-pill { white-space: normal; max-width: 100%; text-transform: none; letter-spacing: normal; font-size: 0.875rem; }
 }

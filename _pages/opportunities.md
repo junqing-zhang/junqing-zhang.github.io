@@ -8,113 +8,129 @@ description: "PhD, postdoctoral fellowship, and visiting researcher opportunitie
 
 <div class="opportunities-page" markdown="1">
 
-I welcome enquiries from prospective PhD students, visiting researchers and postdoctoral fellowship applicants interested in wireless security and sensing. Visit [the Research Page](/research/) for our research topics.
-
-<nav class="opportunities-pathways" aria-label="Explore opportunities">
-  <div class="section-card opportunity-card">
-    <h2><a href="#phd-study">PhD study <span aria-hidden="true">→</span></a></h2>
-    <p>Discuss research interests and supervision throughout the year. Find admissions guidance and funding information below.</p>
-  </div>
-  <div class="section-card opportunity-card">
-    <h2><a href="#visiting-researchers">Visiting researchers <span aria-hidden="true">→</span></a></h2>
-    <p>Explore an academic visit or research collaboration in wireless communications, security and sensing.</p>
-  </div>
-  <div class="section-card opportunity-card">
-    <h2><a href="#postdoctoral-fellowships">Postdoctoral fellowships <span aria-hidden="true">→</span></a></h2>
-    <p>Get in touch about developing a personal fellowship application with Liverpool as your host.</p>
-  </div>
-</nav>
-
-<p class="opportunities-note">Funding and availability vary by route; please see the details below.</p>
-
-<section class="opportunities-section" aria-labelledby="phd-study" markdown="1">
-
-## PhD study
-
-PhD applications are welcome throughout the year, with flexible start dates once an unconditional offer has been received. Please discuss your research interests with me and check the University's academic and English language requirements before applying. Admission and funding are separate processes.
+I welcome enquiries from prospective PhD students, visiting researchers and postdoctoral fellowship applicants interested in joining my research group at the University of Liverpool. We work on wireless security and sensing. Explore our [research topics](/research/) to see how your interests fit with our work.
+{: .opportunities-intro}
 
 <aside class="section-card opportunities-enquire" aria-labelledby="how-to-enquire" markdown="1">
 
-### How to enquire
+## How to Enquire
 
-Prospective PhD students should email [{{ site.email }}](mailto:{{ site.email }}) with their **CV and academic transcripts** to discuss PhD supervision.
+Please email [{{ site.email }}](mailto:{{ site.email }}) with your **CV** and a brief description of your **research interests**. Please also include the following details.
+
+- **PhD applicants** — Your academic transcripts and intended start date.
+- **Visiting researchers** — Your proposed research topic, visit dates and funding arrangements. Visiting PhD students should also include academic transcripts.
+- **Postdoctoral fellowship applicants** — Your proposed research topic and the fellowship scheme you have in mind.
 
 </aside>
+
+<nav class="opportunities-pathways" aria-label="Explore opportunities">
+  <div class="section-card opportunity-card">
+    <a href="#phd-study">PhD Study <span aria-hidden="true">→</span></a>
+    <p>Explore supervision, entry requirements, application steps and funding options.</p>
+  </div>
+  <div class="section-card opportunity-card">
+    <a href="#visiting-researchers">Visiting Researchers <span aria-hidden="true">→</span></a>
+    <p>Plan an academic visit, research collaboration or a visit as a PhD student.</p>
+  </div>
+  <div class="section-card opportunity-card">
+    <a href="#postdoctoral-fellowships">Postdoctoral Fellowships <span aria-hidden="true">→</span></a>
+    <p>Explore fellowship schemes and develop a proposal with Liverpool as your host.</p>
+  </div>
+</nav>
+
+<section class="opportunities-section" aria-labelledby="phd-study" markdown="1">
+
+## PhD Study
+
+I welcome PhD applications throughout the year. Start dates are flexible once you have received an unconditional offer. Before applying, please [contact me](#how-to-enquire) to discuss your research interests and potential projects.
+
+**Admission and funding are separate processes.** Check the entry requirements for your programme and explore [funding options](#fees-and-funding) early.
 
 <div class="opportunities-columns" markdown="1">
 
 <div markdown="1">
 
-### Academic background
+### Academic Background
 
-You should normally have, or expect to obtain, a BSc or MSc in Electrical and Electronic Engineering, Computer Science, Applied Mathematics or a closely related discipline. **A Master's degree is not compulsory:** applicants with a suitable Bachelor's degree may apply directly.
+For the [Computer Science PhD](https://www.liverpool.ac.uk/courses/computer-science-phd), you need a UK 2:1 honours degree or equivalent in computer science, electrical and electronic engineering, applied mathematics or a related subject. **A master's degree is not required.** 
 
-Experience in wireless communications and networks, software-defined radio, cyber security, machine learning and deep learning, signal processing and statistics, or mathematical optimisation would be advantageous. A strong mathematical background and/or good programming skills are highly desirable; Python, MATLAB and C/C++ are particularly useful.
+Experience in one or more of these areas would be useful:
+- Wireless communications and networks
+- Software-defined radio
+- Cyber security
+- Machine learning and deep learning
+- Signal processing and statistics
+
+Strong mathematical or programming skills are particularly valuable. We use Python, MATLAB and C/C++.
 
 </div>
 <div markdown="1">
 
-### English language
+### English Language Requirements
 
-Good written and spoken English is needed for research, technical communication and academic publications. The English language guidance for prospective PhD and visiting PhD students is IELTS 6.5 overall, with no component below 5.5, or an equivalent recognised qualification. Confirm the requirements for your programme using the [University's official English language guidance](https://www.liverpool.ac.uk/study/international/apply/english-language/).
+For the Computer Science PhD, the University accepts **IELTS 6.5 overall, with no component below 5.5**, or a recognised equivalent.
 
-### Applying
+Check the [University's English language guidance](https://www.liverpool.ac.uk/study/international/apply/english-language/) for accepted qualifications. If you are planning a PhD visit, please confirm which requirements apply to your visit.
 
-Follow the [University's PhD application guidance](https://www.liverpool.ac.uk/postgraduate-research/how-to-apply/) and prepare the required documents, including a [research proposal](https://www.liverpool.ac.uk/postgraduate-research/how-to-apply/research-proposal/).
+### How to Apply
+
+After discussing your project with me, prepare your research proposal and submit a formal application through the University.
+
+- [PhD application guidance](https://www.liverpool.ac.uk/postgraduate-research/how-to-apply/)
+- [Preparing a research proposal](https://www.liverpool.ac.uk/postgraduate-research/how-to-apply/research-proposal/)
 
 </div>
 </div>
 
-### China Scholarship Council funding
+### Fees and Funding
 
-The Liverpool–CSC scholarship combines University tuition-fee support with a CSC living allowance. This is a competitive funding route; check the official guidance for eligibility and the relevant application round.
+I welcome self-funded PhD applicants and applicants with external scholarships. I am also happy to work with prospective students to develop a scholarship application together. If you have a scheme in mind, please include its name and deadline in your enquiry.
+
+See the [University's PhD fees and funding page](https://www.liverpool.ac.uk/postgraduate-research/fees-and-funding/) for tuition fees, scholarships and other funding opportunities.
+
+#### China Scholarship Council (CSC) Scholarships
+
+The University of Liverpool and the China Scholarship Council (CSC) jointly support eligible PhD students through a competitive scholarship scheme. The University covers tuition fees and the CSC provides a living allowance.
 
 <ol class="opportunities-steps">
-  <li><strong>Apply for a Liverpool PhD.</strong> Indicate that you wish to apply for “Liverpool CSC scholarship” funding.</li>
-  <li><strong>Apply for University nomination.</strong> Once you have your student ID, submit the CSC application form, academic CV and a 500-word research proposal as directed by the University.</li>
-  <li><strong>Apply to CSC.</strong> Following notification of the University's nomination outcome, submit your CSC application by the relevant CSC deadline.</li>
+  <li><strong>Apply for PhD admission at Liverpool.</strong> Indicate that you intend to apply for a Liverpool–CSC scholarship.</li>
+  <li><strong>Apply for University nomination.</strong> Once you receive your student ID, submit the documents listed in the University's guidance for your intake.</li>
+  <li><strong>Apply to the CSC.</strong> If nominated, submit your application to the CSC by its deadline.</li>
 </ol>
 
-<p><a class="btn-pill btn-website" href="https://www.liverpool.ac.uk/study/postgraduate-research/fees-and-funding/scholarships-and-awards/the-university-of-liverpool-and-china-scholarship-council-awards/">Official Liverpool CSC guidance <span aria-hidden="true">→</span></a></p>
-
-Refer to the official page for application forms and dates for your intended intake.
+<p><a class="btn-pill btn-website" href="https://www.liverpool.ac.uk/study/postgraduate-research/fees-and-funding/scholarships-and-awards/the-university-of-liverpool-and-china-scholarship-council-awards/">Official Liverpool–CSC Scholarship Guidance <span aria-hidden="true">→</span></a></p>
 
 </section>
 
 <section class="opportunities-section" aria-labelledby="visiting-researchers" markdown="1">
 
-## Visiting researchers
+## Visiting Researchers
 
-I welcome enquiries about academic visits and research collaborations in wireless communications, security and sensing. Please [email me](mailto:{{ site.email }}) with your CV, proposed research topic and intended visit dates. Prospective visiting PhD students should also include academic transcripts.
+I welcome visiting PhD students, postdoctoral researchers and academic staff interested in collaborating on wireless communications, security and sensing. Please [get in touch](#how-to-enquire) to discuss how we could work together during your visit.
 
-I am afraid that our research group is unable to provide financial support to visiting students.
+### CSC Funding for Visiting Researchers
 
-[Funding for Chinese students:] CSC offers funding routes for visiting PhD students and visiting scholars. These follow a different application process from full PhD scholarships; please contact me if you are interested. Visiting PhD students should also check the English language guidance above.
+The CSC offers funding for visiting PhD students and visiting scholars. The application process differs from the full PhD scholarship process. If you plan to apply, please mention the visiting scheme in your enquiry. Visiting PhD students should also check the [English language guidance](#english-language-requirements).
 
 </section>
 
 <section class="opportunities-section" aria-labelledby="postdoctoral-fellowships" markdown="1">
 
-## Postdoctoral fellowships
+## Postdoctoral Fellowships
 
-The School of Computer Science and Informatics supports personal fellowship applicants and hosts researchers with these awards. Please [contact me](mailto:{{ site.email }}) if you would like to explore a fellowship application, and read the [School's fellowship guidance](https://www.liverpool.ac.uk/computer-science-and-informatics/fellowships/).
+I welcome enquiries from researchers who would like to develop a postdoctoral fellowship proposal with the University of Liverpool as their host institution. Please [contact me](#how-to-enquire) to discuss your research ideas and read the [School of Computer Science and Informatics fellowship guidance](https://www.liverpool.ac.uk/computer-science-and-informatics/fellowships/).
 
-<div class="opportunities-columns" markdown="1">
-
-<div markdown="1">
-
-### Newton International Fellowships
-
-Interested in applying with us? Check the [Royal Society's Newton International Fellowships page](https://royalsociety.org/grants-schemes-awards/grants/newton-international/) for current eligibility, application dates and guidance, then get in touch to discuss your proposal.
-
-</div>
-<div markdown="1">
-
-### Marie Skłodowska-Curie Postdoctoral Fellowships
-
-Visit the [official MSCA Postdoctoral Fellowships page](https://marie-sklodowska-curie-actions.ec.europa.eu/actions/postdoctoral-fellowships) for current calls, deadlines and eligibility. Please contact me to discuss a potential application with Liverpool as host.
-
-</div>
+<div class="opportunities-columns">
+  <div class="section-card opportunity-card">
+    <h3>Newton International Fellowships</h3>
+    <p>Check the Royal Society's eligibility criteria, application dates and proposal guidance.</p>
+    <a href="https://royalsociety.org/grants-schemes-awards/grants/newton-international/" aria-label="View fellowship details for Newton International Fellowships">View fellowship details <span aria-hidden="true">→</span></a>
+  </div>
+  <div class="section-card opportunity-card">
+    <h3>Marie Skłodowska-Curie Postdoctoral Fellowships</h3>
+    <p>Check the European Commission's current calls, eligibility rules and deadlines.</p>
+    <a href="https://marie-sklodowska-curie-actions.ec.europa.eu/actions/postdoctoral-fellowships" aria-label="View fellowship details for Marie Skłodowska-Curie Postdoctoral Fellowships">View fellowship details <span aria-hidden="true">→</span></a>
+  </div>
 </div>
 </section>
 
