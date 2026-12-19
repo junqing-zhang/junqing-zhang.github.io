@@ -8,32 +8,7 @@ description: "PhD, postdoctoral fellowship, and visiting researcher opportunitie
 
 <div class="opportunities-page" markdown="1">
 
-I welcome enquiries from prospective PhD students, visiting researchers and postdoctoral fellowship applicants interested in wireless security and sensing. I am part of the Advanced Networks Research Group at the University of Liverpool, and welcome new research directions and interdisciplinary collaborations.
-
-
-
-<section class="opportunities-interests" aria-labelledby="research-interests" markdown="1">
-
-Our work uses wireless signals, hardware characteristics and propagation channels to develop security and sensing applications. The wider group brings expertise in wireless communications, security and trust, artificial intelligence, 5G and beyond, and embedded systems.
-
-<div class="opportunities-columns" markdown="1">
-
-<div markdown="1">
-
-### Wireless security
-
-Physical-layer security, including [key generation from wireless channels]({{ '/research/keygen/' | relative_url }}), [radio-frequency fingerprint identification]({{ '/research/rffi/' | relative_url }}) and [physical-layer authentication]({{ '/research/phy-auth/' | relative_url }}).
-
-</div>
-<div markdown="1">
-
-### Wireless sensing
-
-[Wi-Fi sensing]({{ '/research/wifi-sensing/' | relative_url }}) and [mmWave radar sensing]({{ '/research/mmwave-radar/' | relative_url }}), alongside new interdisciplinary applications.
-
-</div>
-</div>
-</section>
+I welcome enquiries from prospective PhD students, visiting researchers and postdoctoral fellowship applicants interested in wireless security and sensing. Visit [the Research Page](/research/) for our research topics.
 
 <nav class="opportunities-pathways" aria-label="Explore opportunities">
   <div class="section-card opportunity-card">

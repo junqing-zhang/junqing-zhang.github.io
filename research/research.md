@@ -5,8 +5,9 @@ permalink: /research/
 description: "Research on radio-frequency fingerprint identification, physical-layer security, wireless key generation, Wi-Fi sensing, and mmWave radar sensing."
 ---
 
-My research focuses on developing innovative physical-layer security and wireless sensing solutions for future wireless and IoT systems. It aims to bridge the gap between theoretical research and practical implementation through advanced signal processing, machine learning, and extensive experimental validation using state-of-the-art wireless testbeds and equipment.
+My research focuses on developing innovative physical-layer security and wireless sensing solutions for future wireless and IoT systems. It aims to bridge the gap between theoretical research and practical implementation through advanced signal processing, machine learning, and extensive experimental validation using state-of-the-art wireless testbeds and equipment. Our work uses wireless signals, hardware characteristics and propagation channels to develop security and sensing applications. 
 {: .research-intro}
+
 
 ## Wireless Security
 

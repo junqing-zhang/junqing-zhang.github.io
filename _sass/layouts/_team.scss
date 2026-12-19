@@ -141,7 +141,7 @@
 
 // People page: reuse the site's team components with compact, left-aligned content.
 .people-page {
-  .people-intro { max-width: 80ch; }
+  .people-intro { max-width: none; }
 
   .team-grid {
     grid-template-columns: repeat(3, minmax(0, 1fr));
