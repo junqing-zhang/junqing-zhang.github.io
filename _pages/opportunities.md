@@ -14,8 +14,6 @@ I welcome enquiries from prospective PhD students, visiting researchers and post
 
 <section class="opportunities-interests" aria-labelledby="research-interests" markdown="1">
 
-## Research interests
-
 Our work uses wireless signals, hardware characteristics and propagation channels to develop security and sensing applications. The wider group brings expertise in wireless communications, security and trust, artificial intelligence, 5G and beyond, and embedded systems.
 
 <div class="opportunities-columns" markdown="1">
