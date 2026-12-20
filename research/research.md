@@ -19,8 +19,8 @@ We combine wireless communications theory, signal processing and machine learnin
   title="Radio-Frequency Fingerprint Identification"
   id="radio-frequency-fingerprint-identification"
   url="/research/rffi/"
-  image="/research/rffi/images/RFFI_card.webp"
-  alt="Radio-frequency fingerprint identification workflow from wireless device signals to device classification"
+  image="/research/images/research_cards/webp/rffi_card.webp"
+  alt="Wi-Fi device identification using time-domain signals captured by a software-defined radio."
   width="1774" height="887" eager=true
   description="Radio-frequency fingerprint identification (RFFI) uses small manufacturing differences in radio hardware to distinguish devices, much like human fingerprints distinguish people. We develop signal processing and deep learning techniques to identify IoT devices from their transmissions."
 %}
@@ -29,9 +29,9 @@ We combine wireless communications theory, signal processing and machine learnin
   title="Key Generation from Wireless Channels"
   id="key-generation-from-wireless-channels"
   url="/research/keygen/"
-  image="/research/keygen/images/keygen_model.webp"
-  alt="Wireless channel-based secret key generation between two legitimate devices"
-  width="1640" height="784" eager=true
+  image="/research/images/research_cards/webp/keygen_card.webp"
+  alt="Two wireless devices deriving a shared secret key from reciprocal channel measurements."
+  width="1774" height="887" eager=true
   description="Two devices can use measurements of their shared wireless channel to generate a secret key. We study how to use channel randomness and reciprocity to make key generation practical for IoT devices with limited computing power."
 %}
 
@@ -39,9 +39,9 @@ We combine wireless communications theory, signal processing and machine learnin
   title="Physical-Layer Authentication"
   id="physical-layer-authentication"
   url="/research/phy-auth/"
-  image="/research/phy-auth/images/phy-auth.svg"
-  alt="Channel state information-based physical-layer authentication pipeline"
-  width="907" height="378"
+  image="/research/images/research_cards/webp/phy_auth_card.webp"
+  alt="CSI-based authentication distinguishing a legitimate transmitter from an attacker."
+  width="1774" height="887"
   description="Physical-layer authentication uses signal and channel characteristics to verify a transmitter's claimed identity. We investigate how signal processing and deep learning can provide a lightweight way to authenticate wireless devices alongside conventional cryptographic methods."
 %}
 
@@ -55,9 +55,9 @@ We combine wireless communications theory, signal processing and machine learnin
   title="Wi-Fi Sensing"
   id="wi-fi-sensing"
   url="/research/wifi-sensing/"
-  image="/research/wifi-sensing/images/WirelessSensingSystemModel.webp"
-  alt="Wi-Fi sensing system using changes in wireless propagation to recognise activities"
-  width="881" height="480"
+  image="/research/images/research_cards/webp/wifi_sensing_card.webp"
+  alt="Human activity recognition using Wi-Fi channel state information."
+  width="1774" height="887"
   description="People moving through a room change how Wi-Fi signals travel between devices. We use signal processing and deep learning to interpret these changes, recognise activities and gestures, and monitor the environment using Wi-Fi infrastructure."
 %}
 
@@ -65,9 +65,9 @@ We combine wireless communications theory, signal processing and machine learnin
   title="mmWave Radar Sensing"
   id="mmwave-radar-sensing" legacy_id="mmWave-radar-sensing"
   url="/research/mmwave-radar/"
-  image="/research/mmwave-radar-sensing/images/mmwave-radar-sensing.webp"
-  alt="mmWave radar sensing pipeline for contactless human activity recognition"
-  width="1672" height="941"
+  image="/research/images/research_cards/webp/mmwave_sensing_card.webp"
+  alt="Human activity recognition using mmWave radar and micro-Doppler spectrograms."
+  width="1774" height="887"
   description="Millimetre-wave (mmWave) radar uses reflected radio signals to measure distance and velocity. We investigate how radar signal processing and deep learning can detect a person's presence and recognise activities and gestures without requiring wearable sensors."
 %}
 
@@ -81,8 +81,8 @@ We combine wireless communications theory, signal processing and machine learnin
   title="Datasets and Code"
   id="datasets-and-code"
   url="/research/dataset-code/"
-  image="/research/images/dataset_code.webp"
-  alt="Open research datasets and source code for wireless security and sensing"
+  image="/research/images/research_cards/webp/dataset_code_card.webp"
+  alt="LoRa RF fingerprinting and Wi-Fi authentication datasets and source code."
   width="1774" height="887"
   description="Access public datasets and source code to reproduce our experiments and build on our research in wireless security and sensing."
   action="View Datasets and Code"
@@ -92,8 +92,8 @@ We combine wireless communications theory, signal processing and machine learnin
   title="Research Demonstrations"
   id="research-demonstrations"
   url="/research-demo/research-demo-main-page/"
-  image="/research/images/research-demo.webp"
-  alt="Research demonstrations translating wireless security techniques into practical systems"
+  image="/research/images/research_cards/webp/demo_card.webp"
+  alt="RF fingerprint identification and wireless secret key generation demonstrations."
   width="1774" height="887"
   description="Watch demonstrations of Wi-Fi and LoRa device identification, wireless key generation and LoRaWAN applications on experimental platforms."
   action="View Demonstrations"
@@ -103,8 +103,8 @@ We combine wireless communications theory, signal processing and machine learnin
   title="Resources and Facilities"
   id="resources-and-facilities"
   url="/research/resources-and-facilities/"
-  image="/research/images/research-facility.webp"
-  alt="Wireless research equipment including software-defined radios, antennas, computers, and measurement instruments"
+  image="/research/images/research_cards/webp/resources_card.webp"
+  alt="Software-defined radios, IoT devices, radar sensors and GPU computing platforms."
   width="1774" height="887"
   description="Explore our experimental facilities, including software-defined radios, wireless development kits, GPU computing systems, sensing devices and specialist RF measurement equipment."
   action="Explore Facilities"
