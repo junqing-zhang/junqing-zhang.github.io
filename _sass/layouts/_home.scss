@@ -25,11 +25,27 @@
     margin-top: 0;
   }
 
-  // Introductory paragraphs share the larger lead-in styling.
+  // Biography paragraphs inherit the body font size.
   > p:nth-of-type(-n + 2) {
-    font-size: 1.0625rem;
+    max-width: none;
     line-height: 1.8;
     color: var(--text-primary);
+  }
+}
+
+.home-full-width {
+  .home-topics {
+    margin: 0;
+    padding-left: 1.25em;
+    overflow-wrap: anywhere;
+  }
+
+  .home-action { margin: var(--space-4) 0 0; }
+  .home-resources { margin-top: var(--space-10); }
+
+  .selected-pubs ol.bibliography > li {
+    max-width: none;
+    overflow-wrap: anywhere;
   }
 }
 

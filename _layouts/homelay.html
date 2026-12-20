@@ -2,12 +2,17 @@
 layout: default
 ---
 
+{% assign home_sections = content | split: '<!-- home-full-width -->' %}
 <div class="home-grid">
   <div class="home-content">
-    {{ content }}
+    {{ home_sections[0] }}
   </div>
 
   <div class="home-sidebar">
     {% include sidebar.html %}
   </div>
+</div>
+
+<div class="home-full-width">
+  {{ home_sections[1] }}
 </div>
