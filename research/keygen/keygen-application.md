@@ -1,6 +1,5 @@
 ---
 layout: page
-research_section: keygen
 title: "Key Generation Applications"
 description: "Applications and use cases of Key Generation from Wireless Channels for secure wireless communications."
 show_last_updated: true
@@ -15,8 +14,6 @@ tags:
   - Key Generation
   - Application
 ---
-
-{% include research-nav.html section="keygen" %}
 
 This page introduces applications of wireless channel-based key generation across different communication technologies.
 

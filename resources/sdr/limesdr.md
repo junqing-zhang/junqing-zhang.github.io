@@ -1,5 +1,6 @@
 ---
 layout: page
+page_type: reading
 title: 'Software-Defined Radio - LimeSDR'
 show_last_updated: true
 permalink: /resources/sdr/limesdr/
@@ -13,7 +14,7 @@ tags:
 
 This page provides setup guides, software, and learning resources for LimeSDR.
 
-{% include toc title="On this page" %}
+{% include toc %}
 
 ## Overview
 

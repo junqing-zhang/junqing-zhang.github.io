@@ -1,12 +1,11 @@
 ---
 layout: page
+page_type: reading
 show_last_updated: true
-research_section: rffi
 title: "How to Construct an RFFI System"
 description: "A practical guide to constructing an RFFI system, covering transmitters, SDR receivers, signal collection, preprocessing, and classification."
 permalink: /research/rffi/rffi-get-started/
 math: true
-toc: true
 categories:
   - Research
   - RFFI
@@ -14,17 +13,15 @@ tags:
   - RFFI
 ---
 
-{% include research-nav.html section="rffi" %}
-
 This tutorial explains how to construct a radio-frequency fingerprint identification (RFFI) system, from obtaining signals to evaluating a trained classifier. The implementation depends on the wireless technology and the selected transmitter and receiver platforms. For further background, see {% cite zhang2023radio %}.
 
 For an end-to-end starting point, follow the [LoRa RFFI example](#lora-rffi) below. It provides a dataset and source code, so you can try the classification workflow before building a signal-collection testbed.
 
-{% include toc title="On this page" %}
+{% include toc %}
 
 As shown below, an RFFI testbed consists of several devices under test (DUTs) and a receiver. The system identifies the transmitting device by analysing hardware-related characteristics in the physical-layer signals captured by the receiver.
 
-<figure class="content-figure content-figure--text-column">
+<figure class="content-figure">
   <img src="{{ '/research/rffi/images/RFFI_DL.png' | relative_url }}" width="600" height="396" alt="Deep-learning-based RFFI system workflow" loading="lazy">
   <figcaption>Deep-learning-based RFFI system workflow.</figcaption>
 </figure>
@@ -102,7 +99,7 @@ These RF bandwidths do not necessarily equal the bandwidth that can be continuou
 For an introduction to SDR and digital signal processing, see [PySDR](https://pysdr.org/index.html){:target="_blank"}.
 
 The laboratory setups described here typically use a host PC to configure the SDR, receive samples, and store recordings. Some SDR platforms include embedded processors and can support standalone applications, depending on their software and hardware configuration. For RFFI research, a signal-reception program is required to capture valid wireless packets. The figure below shows the flow chart of a basic signal-collection program.
-<figure class="content-figure content-figure--narrow content-figure--text-column">
+<figure class="content-figure content-figure--narrow">
   <img src="{{ '/research/rffi/images/signal_collection_program.png' | relative_url }}" width="300" height="500" alt="Flow chart of an SDR signal-collection program" loading="lazy">
   <figcaption>Basic processing flow for an SDR signal-collection program.</figcaption>
 </figure>

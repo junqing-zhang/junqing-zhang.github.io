@@ -1,6 +1,5 @@
 ---
 layout: page
-research_section: rffi
 title: "Radio-Frequency Fingerprint Identification Project"
 description: "Research projects from the University of Liverpool on Radio-Frequency Fingerprint Identification."
 show_last_updated: true
@@ -12,8 +11,6 @@ tags:
   - RFFI
   - Research Project
 ---
-
-{% include research-nav.html section="rffi" %}
 
 This page presents research projects on radio-frequency fingerprint identification.
 

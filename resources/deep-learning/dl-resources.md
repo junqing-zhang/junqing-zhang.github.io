@@ -13,7 +13,7 @@ tags:
 
 This page summarizes deep learning online resources.
 
-{% include toc title="On this page" %}
+{% include toc %}
 
 
 ## Code Examples - TensorFlow + Keras

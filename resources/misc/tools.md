@@ -1,5 +1,6 @@
 ---
 layout: page
+page_type: reading
 title: 'Tools for Research and Everyday Work'
 show_last_updated: true
 permalink: /resources/misc/tools/
@@ -12,7 +13,7 @@ tags:
 
 This page collects tools I use for research and everyday work, including figure preparation, screen recording, writing, file search, and remote access. Each entry explains its purpose and links to further information. Some tools are free; others require a licence or offer a limited free edition.
 
-{% include toc title="On this page" %}
+{% include toc %}
 
 ## Figures and Diagrams
 

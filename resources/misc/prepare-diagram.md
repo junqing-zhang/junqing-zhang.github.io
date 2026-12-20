@@ -1,5 +1,6 @@
 ---
 layout: page
+page_type: reading
 title: 'How to Prepare Figures and Diagrams for Publication'
 show_last_updated: true
 permalink: /resources/misc/prepare-diagram/
@@ -10,7 +11,7 @@ tags:
   - LaTeX
 ---
 
-{% include toc title="On this page" %}
+{% include toc %}
 
 This guide explains how to create, size, and export clear figures for academic publications.
 

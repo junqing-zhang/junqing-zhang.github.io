@@ -1,9 +1,10 @@
 ---
 layout: page
+page_type: reading
 title: "Skies with Safety: Distributed Identification of Unmanned Aerial Vehicles Using RF Hardware Fingerprints"
 permalink: /funding-and-awards/project-rs-2023-uav-rffi/
 ---
-{% include toc title="On this page" %}
+{% include toc %}
 
 ## Overview
 * Funder: Royal Society

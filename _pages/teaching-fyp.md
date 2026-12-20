@@ -2,7 +2,6 @@
 layout: page
 title: "Teaching - Final Year Project"
 permalink: /teaching-fyp/
-toc: true
 ---
 
 Below is a list of the final-year projects that I am supervising or have supervised. Students are also welcome to propose their own projects.

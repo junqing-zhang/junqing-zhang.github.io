@@ -27,7 +27,6 @@
 
   // Biography paragraphs inherit the body font size.
   > p:nth-of-type(-n + 2) {
-    max-width: none;
     line-height: 1.8;
     color: var(--text-primary);
   }
@@ -42,11 +41,6 @@
 
   .home-action { margin: var(--space-4) 0 0; }
   .home-resources { margin-top: var(--space-10); }
-
-  .selected-pubs ol.bibliography > li {
-    max-width: none;
-    overflow-wrap: anywhere;
-  }
 }
 
 // Hero heading — the person's name, large and prominent
@@ -74,7 +68,6 @@
   color: var(--text-muted);
   margin-bottom: var(--space-8);
   font-style: italic;
-  max-width: none;
 }
 
 // Banner image — editorial frame with caption

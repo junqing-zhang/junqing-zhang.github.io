@@ -1,10 +1,8 @@
 ---
 layout: page
 show_last_updated: true
-research_section: rffi
 title: "Radio-Frequency Fingerprint Identification Dataset"
 description: "Public datasets and experimental resources for research on Radio-Frequency Fingerprint Identification."
-show_last_updated: true
 permalink: /research/rffi/rffi-dataset/
 categories:
   - Research
@@ -14,11 +12,9 @@ tags:
   - Dataset
 ---
 
-{% include research-nav.html section="rffi" %}
-
 This page lists publicly available datasets and source code for RFFI research. We have validated only those provided by our group. Users should independently assess the quality and suitability of resources from other sources.
 
-{% include toc title="On this page" %}
+{% include toc %}
 
 ## LoRa Dataset 
 ### University of Liverpool

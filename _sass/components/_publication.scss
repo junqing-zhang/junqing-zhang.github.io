@@ -19,7 +19,6 @@
     list-style: none;
     padding: 0;
     margin: 0;
-    li { max-width: 100%; }
     a { overflow-wrap: anywhere; }
     li:not(:last-child)::after {
       content: '·';
@@ -29,6 +28,14 @@
   }
 }
 
+// Scholar lists and Markdown entries share the available publication width.
+.bibliography > li,
+.pub-list > :is(ol, ul) > li,
+.pub-list > p,
+.pub-entry {
+  overflow-wrap: anywhere;
+}
+
 .pub-entry {
   padding: var(--space-6) 0;
   border-bottom: 1px solid var(--border-color);
@@ -36,22 +43,6 @@
 
   &:last-child {
     border-bottom: none;
-  }
-
-  .pub-title {
-    font-weight: 600;
-    color: var(--text-primary);
-  }
-
-  .pub-authors {
-    font-size: 0.9375rem;
-    color: var(--text-secondary);
-  }
-
-  .pub-venue {
-    font-size: 0.875rem;
-    color: var(--text-muted);
-    font-style: italic;
   }
 
   .pub-actions {

@@ -1,5 +1,6 @@
 ---
 layout: page
+page_type: reading
 title: "RFFI LoRa @ University of Liverpool"
 date: 2026-02-26
 permalink: /research-demo/demo-rffi-lora/
@@ -14,7 +15,7 @@ tags:
 
 A Radio Frequency Fingerprint Identification (RFFI) LoRa demonstration has been developed at University of Liverpool, UK. 
 
-{% include toc title="On this page" %}
+{% include toc %}
 
 ## Overview
 

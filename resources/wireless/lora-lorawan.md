@@ -1,5 +1,6 @@
 ---
 layout: page
+page_type: reading
 title: 'Resources for LoRa and LoRaWAN'
 show_last_updated: true
 permalink: /resources/wireless/lora-lorawan/
@@ -13,7 +14,7 @@ tags:
 
 LoRa and LoRaWAN are designed for energy-efficient, long-range IoT communication. This page provides relevant tutorials, software, and hardware resources.
 
-{% include toc title="On this page" %}
+{% include toc %}
 
 ## LoRa vs LoRaWAN
 Sometimes people use LoRa as the physical layer modulation technique while LoRaWAN as the MAC protocol and also the network structure. In other cases, you may also see that LoRa is used as a general term to represent LoRa/LoRaWAN. 
@@ -76,7 +77,7 @@ LoRaWAN is a media access control (MAC) protocol for wide area networks. It is d
 The first LoRaWAN specification was published on January 2015 ([Download](https://lora-alliance.org/sites/default/files/2018-05/2015_-_lorawan_specification_1r0_611_1.pdf)) and the latest LoRaWAN specifications is LoRaWAN® Specification v1.0.3 (July 2018) [Download](https://lora-alliance.org/lorawan-for-developers){:target="_blank"}.
 
 A complete LoRaWAN application requires end devices, gateway, network server, and an application.
-<figure class="content-figure content-figure--text-column">
+<figure class="content-figure">
   <img src="/resources/wireless/images/lorawan_architecture.png" alt="LoRaWAN Architecture" width="810" height="439" />
   <figcaption>LoRaWAN Architecture. Source: Page 8 of the white paper  <a href="https://lora-alliance.org/sites/default/files/2018-04/what-is-lorawan.pdf" title="A technical overview of LoRa® and LoRaWAN™">A technical overview of LoRa® and LoRaWAN™"</a> </figcaption>
 </figure>

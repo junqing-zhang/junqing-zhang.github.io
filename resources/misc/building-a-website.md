@@ -1,5 +1,6 @@
 ---
 layout: page
+page_type: reading
 title: "How to Build a Personal Website"
 show_last_updated: true
 permalink: /resources/misc/building-a-website/
@@ -7,7 +8,7 @@ permalink: /resources/misc/building-a-website/
 
 This page shares my experience of choosing a platform for a personal website, along with templates and a practical starting workflow for GitHub Pages.
 
-{% include toc title="On this page" %}
+{% include toc %}
 
 ## Why I Chose GitHub Pages
 

@@ -4,15 +4,13 @@ show_last_updated: true
 title: "Datasets and Code"
 description: "Public datasets and source code supporting reproducible research in wireless security, RFFI, authentication, key generation, and sensing."
 permalink: /research/dataset-code/
-show_last_updated: true
-toc: true
 ---
 
 We have made selected datasets and source code publicly available.
 
 [//]: Please download our datasets from [IEEE Dataport](https://ieee-dataport.org/search/node/Junqing%20Zhang%20Liverpool){:target="_blank"}
 
-{% include toc title="On this page" %}
+{% include toc %}
 
 
 

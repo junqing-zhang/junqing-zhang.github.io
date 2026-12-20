@@ -1,6 +1,5 @@
 // Opportunities: local layout, shared typography and theme tokens.
 .opportunities-page {
-  .opportunities-intro { max-width: none; }
   section > p { max-width: 85ch; }
   a { overflow-wrap: anywhere; }
   h2, h3, h4 { scroll-margin-top: 6rem; }
@@ -82,7 +81,6 @@
     background: var(--accent-light);
     border-left: 3px solid var(--accent);
     padding: var(--space-6);
-    p, li { max-width: none; }
     ul { margin-bottom: 0; }
     h2 { font-size: 1.25rem; margin-bottom: var(--space-2); }
   }

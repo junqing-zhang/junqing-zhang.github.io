@@ -9,7 +9,6 @@ description: "PhD, postdoctoral fellowship, and visiting researcher opportunitie
 <div class="opportunities-page" markdown="1">
 
 I welcome enquiries from prospective PhD students, visiting researchers and postdoctoral fellowship applicants interested in joining my research group at the University of Liverpool. We work on wireless security and sensing. Explore our [research topics](/research/) to see how your interests fit with our work.
-{: .opportunities-intro}
 
 <aside class="section-card opportunities-enquire" aria-labelledby="how-to-enquire" markdown="1">
 

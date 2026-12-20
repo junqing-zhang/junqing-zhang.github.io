@@ -6,10 +6,8 @@ description: "Research on radio-frequency fingerprint identification, physical-l
 ---
 
 My research focuses on **wireless security and sensing** for next-generation wireless networks and the Internet of Things (IoT). We use the distinctive characteristics of radio hardware and wireless channels to identify devices, secure communications and sense human activity and changes in the environment.
-{: .research-intro}
 
 We combine wireless communications theory, signal processing and machine learning with experiments using software-defined radios, IoT devices, Wi-Fi systems and millimetre-wave radar.
-{: .research-intro}
 
 ## Wireless Security
 
@@ -114,8 +112,9 @@ We combine wireless communications theory, signal processing and machine learnin
 
 <aside class="section-card research-collaboration" aria-labelledby="research-collaboration">
   <h2 id="research-collaboration">Interested in our research?</h2>
-  <p>We welcome enquiries about PhD study, research visits and postdoctoral fellowships. Academic and industry partners can <a href="mailto:{{ site.email }}">email me</a> to discuss research collaborations.</p>
-  <a href="{{ '/opportunities/' | relative_url }}">Explore Opportunities &rarr;</a>
+  <p>We welcome enquiries about PhD study, research visits and postdoctoral fellowships. 
+  <a href="{{ '/opportunities/' | relative_url }}">Explore Opportunities &rarr;</a></p>
+  <p>Academic and industry partners can <a href="mailto:{{ site.email }}">email me</a> to discuss research collaborations.</p>
 </aside>
 
 <p class="research-note">Some illustrations on this page were generated using ChatGPT.</p>

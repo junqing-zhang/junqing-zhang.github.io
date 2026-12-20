@@ -3,27 +3,27 @@ layout: default
 ---
 
 <article class="page">
+  {% assign path_parts = page.url | remove_first: '/' | split: '/' %}
+  {% if path_parts[0] == 'research' %}
+    {% assign section = page.research_section | default: path_parts[1] %}
+    {% assign research_nav = site.data.research_navigation[section] %}
+  {% endif %}
   {% include breadcrumbs.html %}
   <header class="page-header">
     <h1 class="page-title">{{ page.title }}</h1>
     {% if page.show_last_updated %}
-      {% assign updated_date = page.last_updated %}
-      {% unless updated_date %}
-        {% assign updated_date = page.path | git_last_modified %}
-      {% endunless %}
-      {% unless updated_date %}
-        {% assign updated_date = page.date %}
-      {% endunless %}
-      {% if updated_date %}
+      {% capture updated_date %}{% include last-updated.html %}{% endcapture %}
+      {% if updated_date != empty %}
         <p class="page-updated">
           Last updated:
-          <time datetime="{{ updated_date | date: '%Y-%m-%d' }}">{{ updated_date | date: '%-d %B %Y' }}</time>
+          <time datetime="{{ updated_date }}">{{ updated_date | date: '%-d %B %Y' }}</time>
         </p>
       {% endif %}
     {% endif %}
   </header>
 
-  <div class="page-content">
+  <div class="page-content{% if page.page_type == 'reading' %} page-content--reading{% endif %}">
+    {% if research_nav %}{% include research-nav.html %}{% endif %}
     {{ content }}
   </div>
 </article>

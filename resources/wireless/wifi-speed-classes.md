@@ -1,5 +1,6 @@
 ---
 layout: page
+page_type: reading
 title: "Understanding Wi-Fi Speed Classes: AC600, AX900, and Beyond"
 description: "A reference to advertised Wi-Fi speed classes, PHY parameters, and theoretical data-rate calculations."
 show_last_updated: true

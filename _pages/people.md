@@ -4,17 +4,14 @@ date: 2026-06-30
 title: "People"
 permalink: /people/
 description: "Researchers and students working with Dr Junqing Zhang in wireless security, radio-frequency fingerprinting, and wireless sensing."
-toc: true
 ---
 
 <div class="people-page" markdown="1">
 We are part of [Advanced Networks group](https://www.liverpool.ac.uk/computer-science-and-informatics/research/research-groups/advanced-networks/), Trustworthy Computing Subject Group, at School of Computer Science and Informatics, University of Liverpool.
-{: .people-intro}
 
 Our research group works on wireless security, physical-layer security, radio-frequency fingerprint identification, wireless sensing, and machine learning for wireless systems.
-{: .people-intro}
 
-{% include toc title="On this page" %}
+{% include toc %}
 
 ## Group Lead
 

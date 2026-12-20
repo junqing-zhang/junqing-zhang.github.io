@@ -3,7 +3,6 @@ layout: page
 title: "Research and Technical Resources"
 permalink: /resources/
 description: "Technical resources for software-defined radio, wireless communications, deep learning, machine learning, and academic research."
-toc: true
 ---
 
 

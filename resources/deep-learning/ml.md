@@ -12,7 +12,7 @@ tags:
 
 This page provides introductory machine-learning resources for beginners.
 
-{% include toc title="On this page" %}
+{% include toc %}
 
 * [Python Machine Learning Tutorial, Scikit-Learn](https://elitedatascience.com/python-machine-learning-tutorial-scikit-learn){:target="_blank"}
 * [Training Support Vector Machines for Multiclass Classification](https://www.kaggle.com/pranathichunduru/svm-for-multiclass-classification/){:target="_blank"}

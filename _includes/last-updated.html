@@ -1,0 +1,5 @@
+{%- assign updated = page.last_updated -%}
+{%- unless updated -%}
+  {%- assign updated = page.path | git_last_modified -%}
+{%- endunless -%}
+{{- updated | default: page.date | date: '%Y-%m-%d' -}}

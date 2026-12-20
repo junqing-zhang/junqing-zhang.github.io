@@ -3,7 +3,6 @@ layout: page
 title: "Teaching"
 permalink: /teaching/
 description: "Teaching and final-year project supervision by Dr Junqing Zhang at the University of Liverpool."
-toc: true
 ---
 
 

@@ -1,5 +1,6 @@
 ---
 layout: page
+page_type: reading
 title: 'Wi-Fi Tools and Implementation'
 show_last_updated: true
 permalink: /resources/wireless/wifi-tools/
@@ -11,7 +12,7 @@ tags:
   - Wi-Fi
 ---
 
-{% include toc title="On this page" %}
+{% include toc %}
 
 ## MATLAB WLAN Toolbox
 The [MATLAB WLAN Toolbox](https://www.mathworks.com/products/wlan.html){:target="_blank"} is one of the most comprehensive and powerful software platforms available for Wi-Fi research and development. It provides a rich collection of functions, reference implementations, and example projects covering both the Physical (PHY) and Medium Access Control (MAC) layers of IEEE 802.11 standards. Researchers can readily generate and decode Wi-Fi waveforms, model wireless channels, evaluate protocol performance, and prototype new algorithms without the complexity of developing a complete Wi-Fi stack from scratch.

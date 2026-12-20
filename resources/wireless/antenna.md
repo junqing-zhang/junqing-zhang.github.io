@@ -13,7 +13,7 @@ tags:
 
 This page provides introductory resources on antennas and their use in wireless systems.
 
-{% include toc title="On this page" %}
+{% include toc %}
 
 ## Overview
 

@@ -1,5 +1,6 @@
 ---
 layout: page
+page_type: reading
 title: "Bio"
 permalink: /bio/
 show_last_updated: true

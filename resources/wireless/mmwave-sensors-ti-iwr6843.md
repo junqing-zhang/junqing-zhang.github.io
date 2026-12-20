@@ -1,5 +1,6 @@
 ---
 layout: page
+page_type: reading
 title: 'TI mmWave Radar Sensors - IWR6843AOPEVM'
 date: 2022-11-26
 permalink: /resources/wireless/mmwave-sensors-ti-iwr6843/

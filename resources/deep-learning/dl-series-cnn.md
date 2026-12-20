@@ -1,5 +1,6 @@
 ---
 layout: page
+page_type: reading
 title: 'Module 4 — CNNs and Computer Vision'
 show_last_updated: true
 permalink: /resources/deep-learning/dl-series-cnn/
@@ -22,7 +23,7 @@ Deep Learning Tutorial Series
 
 This module introduces Convolutional Neural Networks (CNNs), which are the standard approach for image-related deep learning tasks.
 
-{% include toc title="On this page" %}
+{% include toc %}
 
 ---
 

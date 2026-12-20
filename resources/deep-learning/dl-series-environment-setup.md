@@ -1,5 +1,6 @@
 ---
 layout: page
+page_type: reading
 title: 'Module 0 — Environment Setup (Beginner Guide)'
 show_last_updated: true
 permalink: /resources/deep-learning/dl-series-environment-setup/
@@ -21,7 +22,7 @@ Deep Learning Tutorial Series
 
 This guide helps you set up a working Python environment for deep learning using PyTorch. After completing this module, you will be able to run neural network code locally or in notebook environments.
 
-{% include toc title="On this page" %}
+{% include toc %}
 
 
 ## 0.1 What You Will Achieve

@@ -1,11 +1,9 @@
 ---
 layout: page
-research_section: wifi-sensing
 title: "Publication - Wi-Fi Sensing @ University of Liverpool"
 description: "Publications from the University of Liverpool on Wi-Fi Sensing."
 permalink: /research/wifi-sensing/wifi-sensing-pub/
 show_last_updated: true
-toc: true
 categories:
   - Research
   - Wireless Sensing
@@ -14,11 +12,6 @@ tags:
   - Wireless Sensing
   - Wi-Fi Sensing
 ---
-
-{% include research-nav.html section="wifi-sensing" %}
-
-
-
 
 <input type="text" class="pub-search" id="pubSearch" placeholder="Filter by title, author, or year...">
 

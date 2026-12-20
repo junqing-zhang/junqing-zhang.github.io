@@ -1,5 +1,6 @@
 ---
 layout: page
+page_type: reading
 title: 'How to Write a (Good) Paper'
 date: 2020-08-28
 permalink: /resources/misc/writing-good-papers/
@@ -12,7 +13,7 @@ tags:
 
 As a researcher, it is important to write good journal and conference papers. This link summarizes some resources and tips.
 
-{% include toc title="On this page" %}
+{% include toc %}
 
 ## How to Write a Paper
 ## Information for Authors

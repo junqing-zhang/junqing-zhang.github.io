@@ -1,5 +1,6 @@
 ---
 layout: page
+page_type: reading
 title: 'Module 3 — Practical Deep Learning with PyTorch'
 show_last_updated: true
 permalink: /resources/deep-learning/dl-series-pytorch/
@@ -21,7 +22,7 @@ Deep Learning Tutorial Series
 
 This module introduces hands-on deep learning using PyTorch. You will build and train your first neural network end-to-end on a real dataset.
 
-{% include toc title="On this page" %}
+{% include toc %}
 
 ---
 

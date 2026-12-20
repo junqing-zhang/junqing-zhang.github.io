@@ -70,10 +70,8 @@
     "url": "{{ canonical_path | absolute_url }}",
     "description": "{{ meta_description | escape }}",
     {% if page.show_last_updated %}
-    {% assign structured_updated_date = page.last_updated %}
-    {% unless structured_updated_date %}{% assign structured_updated_date = page.path | git_last_modified %}{% endunless %}
-    {% unless structured_updated_date %}{% assign structured_updated_date = page.date %}{% endunless %}
-    {% if structured_updated_date %}"dateModified": "{{ structured_updated_date | date: '%Y-%m-%d' }}",{% endif %}
+    {% capture structured_updated_date %}{% include last-updated.html %}{% endcapture %}
+    {% if structured_updated_date != empty %}"dateModified": "{{ structured_updated_date }}",{% endif %}
     {% endif %}
     "author": {
       "@type": "Person",

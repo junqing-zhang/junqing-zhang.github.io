@@ -10,7 +10,6 @@
   h3 { margin-top: var(--space-6); font-size: 1.25rem; }
   ul { padding-left: var(--space-6); }
   li {
-    max-width: none;
     padding-left: var(--space-1);
     margin-bottom: var(--space-3);
     &::marker { color: var(--accent); }

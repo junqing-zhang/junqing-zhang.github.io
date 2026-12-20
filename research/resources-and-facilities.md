@@ -4,12 +4,11 @@ show_last_updated: true
 title: "Resources and Facilities"
 description: "Wireless research facilities and equipment available in our laboratory, including SDRs, spectrum analysers, IoT platforms, GPUs, radars, and cameras."
 permalink: /research/resources-and-facilities/
-toc: true
 ---
 
 Our group is equipped with advanced testbeds and experimental facilities, enabling us to conduct a wide range of wireless communication experiments and to design and implement embedded Internet of Things (IoT) systems.
 
-{% include toc title="On this page" %}
+{% include toc %}
 
 ## Spectrum Analyzer
 * [Tektronix RSA306B USB Spectrum Analyzer](https://www.tek.com/en/products/spectrum-analyzers/rsa306){:target="_blank"}

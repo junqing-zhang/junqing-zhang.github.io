@@ -1,10 +1,11 @@
 ---
 layout: page
+page_type: reading
 title: "Germany-UK: Securing Device Identification Using Hardware Impairments in RF Circuits"
 permalink: /funding-and-awards/project-epsrc-2025-rffi/
 ---
 
-{% include toc title="On this page" %}
+{% include toc %}
 
 ## Overview
 * Funder: EPSRC

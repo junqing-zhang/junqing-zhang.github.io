@@ -1,12 +1,9 @@
 ---
 layout: page
 show_last_updated: true
-research_section: wifi-sensing
 title: "Wi-Fi Sensing Recommended Reading List"
 description: "Recommended papers, surveys, and learning resources on Wi-Fi Sensing."
 permalink: /research/wifi-sensing/wifi-sensing-recommended-reading/
-show_last_updated: true
-toc: true
 categories:
   - Reading List
   - Wireless Sensing
@@ -19,8 +16,6 @@ scholar:
   sort_by: none
   bibliography_list_attributes: {}
 ---
-
-{% include research-nav.html section="wifi-sensing" %}
 
 ## Survey/Tutorial
 {% nocite yang2023sensefi meneghello2023toward yang2022handson ma2019wifisurvey yousefi2017survey %}

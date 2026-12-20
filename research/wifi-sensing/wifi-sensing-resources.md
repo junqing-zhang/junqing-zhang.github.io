@@ -1,19 +1,15 @@
 ---
 layout: page
 show_last_updated: true
-research_section: wifi-sensing
 title: "Wi-Fi Sensing Resources"
 description: "Software, hardware, tools, and external resources for Wi-Fi Sensing."
 permalink: /research/wifi-sensing/wifi-sensing-resources/
-show_last_updated: true
 categories:
   - Research
   - Wi-Fi Sensing
 tags:
   - Wi-Fi Sensing
 ---
-
-{% include research-nav.html section="wifi-sensing" %}
 
 This page provides datasets, software, tutorials, and other resources for Wi-Fi sensing.
 

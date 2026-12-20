@@ -1,5 +1,6 @@
 ---
 layout: page
+page_type: reading
 title: 'Module 6 — Modern Deep Learning Overview'
 show_last_updated: true
 permalink: /resources/deep-learning/dl-series-modern-dl/
@@ -21,7 +22,7 @@ Deep Learning Tutorial Series
 
 This module introduces models for sequential data and gives a high-level overview of modern deep learning systems, including attention and transformers.
 
-{% include toc title="On this page" %}
+{% include toc %}
 
 ---
 

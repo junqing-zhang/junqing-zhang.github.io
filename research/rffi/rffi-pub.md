@@ -1,11 +1,9 @@
 ---
 layout: page
-research_section: rffi
 title: "Publication - RFFI @ University of Liverpool"
 description: "Publications from the University of Liverpool on Radio-Frequency Fingerprint Identification."
 permalink: /research/rffi/rffi-pub/
 show_last_updated: true
-toc: true
 categories:
   - Research
   - RFFI
@@ -13,9 +11,7 @@ tags:
   - RFFI
 ---
 
-{% include research-nav.html section="rffi" %}
-
-{% include toc title="On this page" %}
+{% include toc %}
 
 
 

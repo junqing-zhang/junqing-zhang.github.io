@@ -1,0 +1,12 @@
+.page-content--reading {
+  // Measure the outer boxes to include list indentation and use the body font for code.
+  p, ul, ol, div.highlighter-rouge {
+    max-width: var(--reading-width);
+  }
+
+  // Standalone diagrams and linked video thumbnails outside prose paragraphs.
+  > img,
+  > a > img {
+    max-width: min(100%, var(--reading-width));
+  }
+}

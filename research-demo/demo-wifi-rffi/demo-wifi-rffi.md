@@ -1,5 +1,6 @@
 ---
 layout: page
+page_type: reading
 title: "Wi-Fi RFFI @ University of Liverpool"
 date: 2025-04-11
 permalink: /research-demo/demo-wifi-rffi/
@@ -14,7 +15,7 @@ tags:
 
 A Wi-Fi Radio Frequency Fingerprint Identification (RFFI) demonstration has been developed at University of Liverpool, UK. 
 
-{% include toc title="On this page" %}
+{% include toc %}
 
 ## Overview
 

@@ -1,11 +1,11 @@
 ---
 layout: page
+page_type: reading
 date: 2025-09-10
 title: "Securing Spectrum Connectivity: Over-the-Air Authentication Using Radio Frequency Fingerprinting"
 permalink: /funding-and-awards/project-epsrc-2024-rffi/
-toc: true
 ---
-{% include toc title="On this page" %}
+{% include toc %}
 
 ## Overview
 * Funder: EPSRC
@@ -25,6 +25,7 @@ Radio frequency fingerprinting identification (RFFI) is an emerging non-cryptogr
 Please visit [Wi-Fi RFFI @ University of Liverpool](/research-demo/demo-wifi-rffi/) for a detailed introduction of our demo.
 
 Click the image below to watch the demo video.
+
 <a href="https://youtu.be/jQuvRcBXh8I" target="_blank"><img src="./wifi_rffi_demo_frontpage.png" alt="WiFI RFFI Demo" width="800" border="10"  height="450" /></a>
 
 

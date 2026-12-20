@@ -1,9 +1,10 @@
 ---
 layout: page
+page_type: reading
 title: "A New Frontier For Internet of Things Security: Far-Flung Key Generation"
 permalink: /funding-and-awards/project-epsrc-2022-nia-keygen/
 ---
-{% include toc title="On this page" %}
+{% include toc %}
 
 ## Overview
 * Funder: EPSRC

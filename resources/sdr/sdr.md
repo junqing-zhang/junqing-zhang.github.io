@@ -1,5 +1,6 @@
 ---
 layout: page
+page_type: reading
 title: 'Software-Defined Radio'
 show_last_updated: true
 permalink: /resources/sdr/
@@ -13,7 +14,7 @@ tags:
 
 This page summarises information for software defined radio (SDR).
 
-{% include toc title="On this page" %}
+{% include toc %}
 
 ## SDR Platforms
 * [Universal Software Radio Peripheral (USRP)](/resources/sdr/usrp/)

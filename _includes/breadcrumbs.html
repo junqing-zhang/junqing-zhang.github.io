@@ -1,7 +1,5 @@
-{% assign breadcrumb_path = page.url | remove_first: '/' %}
-{% assign breadcrumb_parts = breadcrumb_path | split: '/' %}
-{% assign breadcrumb_root = breadcrumb_parts[0] %}
-{% if breadcrumb_parts.size > 1 %}
+{% assign breadcrumb_root = path_parts[0] %}
+{% if path_parts.size > 1 %}
   {% assign root_label = breadcrumb_root | replace: '-', ' ' | capitalize %}
   {% assign root_url = '/' | append: breadcrumb_root | append: '/' %}
   {% case breadcrumb_root %}
@@ -13,19 +11,17 @@
     <ol>
       <li><a href="{{ '/' | relative_url }}">Home</a></li>
       <li><a href="{{ root_url | relative_url }}">{{ root_label }}</a></li>
-      {% if breadcrumb_root == 'research' and breadcrumb_parts.size > 2 %}
-        {% assign research_section = page.research_section | default: breadcrumb_parts[1] %}
-        {% assign subsection = site.data.research_navigation[research_section] %}
-        {% if subsection and page.url != subsection.main_url %}<li><a href="{{ subsection.main_url | relative_url }}">{{ subsection.title }}</a></li>{% endif %}
-      {% elsif breadcrumb_root == 'resources' and breadcrumb_parts.size > 2 %}
-        {% assign resource_label = breadcrumb_parts[1] | replace: '-', ' ' | capitalize %}
-        {% case breadcrumb_parts[1] %}
+      {% if breadcrumb_root == 'research' and path_parts.size > 2 %}
+        {% if research_nav and page.url != research_nav.main_url %}<li><a href="{{ research_nav.main_url | relative_url }}">{{ research_nav.title }}</a></li>{% endif %}
+      {% elsif breadcrumb_root == 'resources' and path_parts.size > 2 %}
+        {% assign resource_label = path_parts[1] | replace: '-', ' ' | capitalize %}
+        {% case path_parts[1] %}
           {% when 'sdr' %}{% assign resource_label = 'Software Defined Radio' %}
           {% when 'wireless' %}{% assign resource_label = 'Wireless Communications' %}
           {% when 'deep-learning' %}{% assign resource_label = 'Deep Learning' %}
           {% when 'misc' %}{% assign resource_label = 'Miscellaneous' %}
         {% endcase %}
-        <li><a href="{{ '/resources/' | append: breadcrumb_parts[1] | append: '/' | relative_url }}">{{ resource_label }}</a></li>
+        <li><a href="{{ '/resources/' | append: path_parts[1] | append: '/' | relative_url }}">{{ resource_label }}</a></li>
       {% endif %}
       <li aria-current="page">{{ page.title }}</li>
     </ol>

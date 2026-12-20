@@ -4,7 +4,6 @@ permalink: /
 title: "About Me"
 excerpt: "About me"
 description: "Dr Junqing Zhang is a Reader at the University of Liverpool researching wireless security, physical-layer security, RF fingerprinting, and wireless sensing."
-toc: true
 ---
 
 Junqing Zhang is a Reader (Associate Professor) in the School of Computer Science and Informatics at the University of Liverpool, UK. He received his PhD from Queen’s University Belfast in 2016. His research focuses on **wireless security and sensing**, with particular interests in radio-frequency fingerprint identification, physical-layer authentication, secret key generation, Wi-Fi sensing and mmWave radar sensing.
@@ -18,7 +17,6 @@ His research combines wireless communications, signal processing and machine lea
 ## Research Areas
 
 My research focuses on developing practical wireless security and sensing solutions for next-generation wireless and Internet of Things (IoT) systems.
-{: .research-intro}
 
 <div class="research-grid">
   <article class="research-card">

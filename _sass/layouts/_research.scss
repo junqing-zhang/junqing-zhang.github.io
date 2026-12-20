@@ -2,10 +2,6 @@
 // Research page — card grid
 // =============================================================
 
-.research-intro {
-  max-width: none;
-}
-
 .research-grid {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
@@ -90,7 +86,6 @@
     font-size: 1rem;
     color: var(--text-secondary);
     line-height: 1.7;
-    max-width: none;
   }
 }
 
@@ -106,7 +101,6 @@
   border-left: 3px solid var(--accent);
 
   h2 { font-size: 1.25rem; margin-bottom: var(--space-2); }
-  p { max-width: none; }
 }
 
 @media (prefers-reduced-motion: reduce) {

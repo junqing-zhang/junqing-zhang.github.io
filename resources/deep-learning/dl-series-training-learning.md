@@ -1,5 +1,6 @@
 ---
 layout: page
+page_type: reading
 title: 'Module 2 — Training & Learning Process'
 show_last_updated: true
 permalink: /resources/deep-learning/dl-series-training-learning/
@@ -21,7 +22,7 @@ Deep Learning Tutorial Series
 
 This module explains how neural networks actually learn from data. The focus is on intuition: how predictions become better over time through feedback.
 
-{% include toc title="On this page" %}
+{% include toc %}
 
 ---
 

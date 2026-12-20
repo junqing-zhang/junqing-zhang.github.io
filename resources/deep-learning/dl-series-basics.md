@@ -1,5 +1,6 @@
 ---
 layout: page
+page_type: reading
 title: 'Module 1 — Machine Learning & Neural Network Basics'
 show_last_updated: true
 permalink: /resources/deep-learning/dl-series-basics/
@@ -21,7 +22,7 @@ Deep Learning Tutorial Series
 
 This module introduces the core ideas behind machine learning and neural networks. The focus is on intuition rather than mathematics or code.
 
-{% include toc title="On this page" %}
+{% include toc %}
 
 ---
 

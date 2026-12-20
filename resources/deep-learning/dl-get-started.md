@@ -1,5 +1,6 @@
 ---
 layout: page
+page_type: reading
 title: 'Deep Learning Tutorial for Beginners, Get Started (Keras)'
 show_last_updated: true
 permalink: /resources/deep-learning/dl-get-started/
@@ -12,7 +13,7 @@ tags:
 
 This page provides a short deep learning tutorial for beginners in this area.
 
-{% include toc title="On this page" %}
+{% include toc %}
 
 ## 1. Introduction to Deep Learning
 

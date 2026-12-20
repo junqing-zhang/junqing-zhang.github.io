@@ -1,5 +1,6 @@
 ---
 layout: page
+page_type: reading
 title: 'Linux For Beginners'
 show_last_updated: true
 permalink: /resources/misc/linux/
@@ -11,7 +12,7 @@ tags:
 
 This page introduces common Linux commands and workflows for beginners.
 
-{% include toc title="On this page" %}
+{% include toc %}
 
 ## Overview
 Linux Test

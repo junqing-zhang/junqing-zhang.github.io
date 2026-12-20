@@ -1,10 +1,8 @@
 ---
 layout: page
 show_last_updated: true
-research_section: rffi
 title: "Radio-Frequency Fingerprint Identification Resources"
 description: "Software, hardware, tools, and external resources for Radio-Frequency Fingerprint Identification."
-show_last_updated: true
 permalink: /research/rffi/rffi-resources/
 categories:
   - Research
@@ -12,8 +10,6 @@ categories:
 tags:
   - RFFI
 ---
-
-{% include research-nav.html section="rffi" %}
 
 This page provides software, datasets, tutorials, and other resources for radio-frequency fingerprint identification.
 

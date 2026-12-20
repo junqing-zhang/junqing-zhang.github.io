@@ -9,37 +9,38 @@ end
 
 page_layout_files.each do |path|
   source = File.read(path)
-  errors << "#{path}: contains a Markdown H1; page layout already supplies the H1" if source.match?(/^#\s+/)
+  body = source.sub(/\A---\s*\n.*?\n---\s*\n/m, "")
+  errors << "#{path}: contains a Markdown H1; page layout already supplies the H1" if body.match?(/^#\s+/)
 
   source.scan(/<img\b[^>]*>/mi).each do |image|
     errors << "#{path}: image is missing alt text" unless image.match?(/\balt\s*=\s*["']/i)
   end
 end
 
-research_pages = Dir.glob("research/**/*.md").select do |path|
-  File.read(path).include?("include research-nav.html")
-end
-
+navigation = YAML.safe_load_file("_data/research_navigation.yml")
 permalinks = {}
+research_pages = []
 
-research_pages.each do |path|
+Dir.glob("research/**/*.md").each do |path|
   source = File.read(path)
   front_matter = source[/\A---\s*\n(.*?)\n---\s*\n/m, 1].to_s
-  section = front_matter[/^research_section:\s*(.+)$/, 1]
   permalink = front_matter[/^permalink:\s*(.+)$/, 1]
+  section = front_matter[/^research_section:\s*(.+)$/, 1] || permalink.to_s.split("/")[2]
+  next unless navigation.key?(section) || path.count("/") > 1
 
+  research_pages << path
+  errors << "#{path}: unknown research section #{section}" unless navigation.key?(section)
+  errors << "#{path}: research navigation is supplied by the layout" if source.include?("include research-nav.html")
   errors << "#{path}: missing description" unless front_matter.match?(/^description:\s*\S/)
-  errors << "#{path}: missing research_section" unless section
   errors << "#{path}: contains a legacy return-to-main-page link" if source.include?("Return to the Main Page")
 
-  permalinks[permalink.strip] = path if permalink
+  permalinks[permalink.strip.chomp("/")] = path if permalink
 end
 
-navigation = YAML.safe_load_file("_data/research_navigation.yml")
 navigation.each do |key, area|
   urls = [area["main_url"], *area.fetch("items", []).map { |item| item["url"] }]
   urls.each do |url|
-    errors << "_data/research_navigation.yml: #{key} points to missing #{url}" unless permalinks.key?(url)
+    errors << "_data/research_navigation.yml: #{key} points to missing #{url}" unless permalinks.key?(url.chomp("/"))
   end
 end
 

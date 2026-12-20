@@ -7,7 +7,6 @@
     border-left: 1px solid var(--border-color);
     > li {
       position: relative;
-      max-width: none;
       &::before {
         content: '';
         position: absolute;
@@ -31,7 +30,7 @@
     border-bottom: 1px solid var(--border-color);
     &:last-child { margin-bottom: 0; border-bottom: 0; }
     h3 { font-size: 1.25rem; margin: 0 0 var(--space-2); }
-    p { max-width: none; margin: 0 0 var(--space-2); }
+    p { margin: 0 0 var(--space-2); }
     p:last-child { margin-bottom: 0; }
   }
 

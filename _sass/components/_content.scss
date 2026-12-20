@@ -22,12 +22,12 @@
   }
 }
 
-.content-figure--medium { max-width: 700px; }
 .content-figure--narrow { max-width: 420px; }
 
 // Match the width and left edge of surrounding paragraphs.
+.page-content--reading .content-figure,
 .content-figure--text-column {
-  max-width: 65ch;
+  max-width: var(--reading-width);
   margin-inline: 0;
 
   // Keep small diagrams and their captions narrow within the text column.

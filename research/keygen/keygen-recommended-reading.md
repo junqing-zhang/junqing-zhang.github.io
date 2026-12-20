@@ -1,10 +1,8 @@
 ---
 layout: page
 show_last_updated: true
-research_section: keygen
 title: "Key Generation Recommended Reading"
 description: "Recommended papers, surveys, and learning resources on Key Generation from Wireless Channels."
-show_last_updated: true
 permalink: /research/keygen/keygen-recommended-reading/
 categories:
   - Research
@@ -16,8 +14,6 @@ tags:
   - Key Generation
   - Reference
 ---
-
-{% include research-nav.html section="keygen" %}
 
 This page provides recommended introductory and advanced reading on key generation from wireless channels.
 

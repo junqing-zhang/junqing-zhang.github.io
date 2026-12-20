@@ -18,7 +18,6 @@
   }
 
   .funding-highlight {
-    max-width: none;
     padding: var(--space-3) var(--space-4);
     border-left: 3px solid var(--accent);
     strong { color: var(--accent); }
@@ -47,16 +46,15 @@
   }
 
   .funding-partners {
-    max-width: none;
     margin: var(--space-4) 0 0;
     font-size: 0.9375rem;
   }
 
   .funding-list {
     padding-left: var(--space-6);
-    li { max-width: none; padding-left: var(--space-1); margin-bottom: var(--space-4); }
+    li { padding-left: var(--space-1); margin-bottom: var(--space-4); }
     li::marker { color: var(--accent); }
-    p { max-width: none; margin: var(--space-1) 0 0; }
+    p { margin: var(--space-1) 0 0; }
   }
 
   .funding-award-links { display: flex; flex-wrap: wrap; gap: var(--space-2) var(--space-4); }

@@ -10,7 +10,7 @@ tags:
 ---
 
 
-{% include toc title="On this page" %}
+{% include toc %}
 
 ## Raspberry Pi
 * [Raspberry Pi Beginner’s Guide: All the Basics, Models & First Projects](https://raspberry.tips/en/category/raspberrypi-einsteiger){:target="_blank"}.

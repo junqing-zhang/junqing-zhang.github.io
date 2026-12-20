@@ -1,9 +1,10 @@
 ---
 layout: page
+page_type: reading
 title: "Classifying Wireless Siblings of the LoRa Family, Radio Frequency Fingerprint Identification using Deep Learning"
 permalink: /funding-and-awards/project-rs-2019-rffi-lora/
 ---
-{% include toc title="On this page" %}
+{% include toc %}
 
 ## Overview
 * Funder: Royal Society
@@ -21,7 +22,7 @@ This project aims to design a robust device authentication scheme by exploiting 
 ## Methodology
 RFF identification is consisted of two stages, namely the training and classification.
  
-<figure class="content-figure content-figure--text-column">
+<figure class="content-figure">
   <img src="./rffi_lora.png" alt="RFFI for LoRa" width="2890" height="1410">
   <figcaption>RFF identification for LoRa </figcaption>
 </figure>

@@ -1,9 +1,10 @@
 ---
 layout: page
+page_type: reading
 title: "Hub for All Spectrum Connectivity (HASC)"
 permalink: /funding-and-awards/project-epsrc-2026-hasc/
 ---
-{% include toc title="On this page" %}
+{% include toc %}
 
 ## Overview
 

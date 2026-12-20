@@ -1,5 +1,6 @@
 ---
 layout: page
+page_type: reading
 title: 'Journals and Conferences of Communications, Networking, Computing and Security'
 show_last_updated: true
 permalink: /resources/misc/journals-conferences/
@@ -11,7 +12,7 @@ tags:
 
 This page summarises the journals and conferences for communications, computing and security.
 
-{% include toc title="On this page" %}
+{% include toc %}
 
 ## Overview
 Journals can be mainly categorized into survey/tutorial-based and technical contribution-based. The latter can be further divided into regular papers (usually longer than eight pages) and letters (less than five pages).

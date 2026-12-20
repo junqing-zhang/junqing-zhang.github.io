@@ -1,6 +1,5 @@
 ---
 layout: page
-research_section: keygen
 title: "Key Generation Project"
 description: "Research projects from the University of Liverpool on Key Generation from Wireless Channels."
 show_last_updated: true
@@ -12,8 +11,6 @@ tags:
   - Key Generation
   - Research Project
 ---
-
-{% include research-nav.html section="keygen" %}
 
 This page presents research projects on key generation from wireless channels.
 

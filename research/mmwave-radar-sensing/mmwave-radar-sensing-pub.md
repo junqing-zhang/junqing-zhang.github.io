@@ -1,11 +1,9 @@
 ---
 layout: page
-research_section: mmwave-radar
 title: "Publication - mmWave Radar Sensing @ University of Liverpool"
 description: "Publications from the University of Liverpool on mmWave Radar Sensing."
 permalink: /research/mmwave-radar/mmwave-radar-pub/
 show_last_updated: true
-toc: true
 categories:
   - Research
   - Wireless Sensing
@@ -14,11 +12,6 @@ tags:
   - Wireless Sensing
   - mmWave Radar Sensing
 ---
-
-{% include research-nav.html section="mmwave-radar" %}
-
-
-
 
 <input type="text" class="pub-search" id="pubSearch" placeholder="Filter by title, author, or year...">
 

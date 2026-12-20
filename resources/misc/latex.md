@@ -1,5 +1,6 @@
 ---
 layout: page
+page_type: reading
 title: 'How to Use LaTeX'
 show_last_updated: true
 permalink: /resources/misc/latex/
@@ -12,7 +13,7 @@ tags:
 
 LaTeX is widely used to prepare reports, academic papers, and presentations. It takes some practice to learn, but it offers consistent formatting and powerful tools for equations, cross-references, and bibliographies. This guide introduces the basics and includes practical examples for IEEE publications.
 
-{% include toc title="On this page" %}
+{% include toc %}
 
 ## 1. Overview
 

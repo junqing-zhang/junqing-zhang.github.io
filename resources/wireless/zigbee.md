@@ -1,9 +1,9 @@
 ---
 layout: page
+page_type: reading
 title: 'Resources for ZigBee and IEEE 802.15.4'
 show_last_updated: true
 permalink: /resources/wireless/zigbee/
-toc: true
 categories:
   - Resources
   - Wireless  
@@ -15,7 +15,7 @@ tags:
 
 This page summarises resources for ZigBee and IEEE 802.15.4. It is still under active update.
 
-{% include toc title="On this page" %}
+{% include toc %}
 
 ## Overview
 IEEE 802.15.4 defines the physical and MAC layers. ZigBee is based on IEEE 802.15.4 but also defines higher layer protocols.

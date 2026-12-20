@@ -1,12 +1,13 @@
 ---
 layout: page
+page_type: reading
 permalink: /terms/
 title: "Terms and Privacy Policy"
 modified: 2016-06-06
 ---
 
 {% include base_path %}
-{% include toc title="On this page" %}
+{% include toc %}
 
 ## Privacy Policy
 

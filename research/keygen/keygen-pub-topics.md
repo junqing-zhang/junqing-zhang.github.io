@@ -1,11 +1,9 @@
 ---
 layout: page
-research_section: keygen
 title: "Publication (By Topics) - Key Generation @ University of Liverpool"
 description: "Publications from the University of Liverpool on Key Generation from Wireless Channels."
 permalink: /research/keygen/keygen-pub-topics/
 show_last_updated: true
-toc: true
 categories:
   - Research
   - Key Generation
@@ -16,13 +14,11 @@ tags:
   - Key Generation
 ---
 
-{% include research-nav.html section="keygen" %}
-
 University of Liverpool has been one of the leading institutions worldwide in the area of _key generation from wireless channels_. We have carried out systematic research to investigate different aspects of this exciting technique, ranging from theoretical modelling, simulation, and experimental validations. This page summarises our key generation publication.
 
 Please find a [Poster]({{ site.url }}/files/pdf/PosterKeyGenLiv.pdf){:target="_blank"} that summarizes our work.
 
-{% include toc title="On this page" %}
+{% include toc %}
 
 <sup>*</sup> denotes corresponding author.
 

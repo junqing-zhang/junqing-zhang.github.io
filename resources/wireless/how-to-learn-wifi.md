@@ -1,5 +1,6 @@
 ---
 layout: page
+page_type: reading
 title: 'How to Learn Wi-Fi PHY: OFDM, Synchronisation and Channel Estimation'
 show_last_updated: true
 permalink: /resources/wireless/how-to-learn-wifi/
@@ -19,7 +20,7 @@ The focus is the preamble and receiver processing. Medium access control (MAC), 
 
 **Learning outcome:** generate a non-high-throughput (non-HT) OFDM packet, identify its training fields, and use them to investigate synchronisation and channel estimation. Work through the reading and exercises in order, then try the optional hardware activities. The simulation starting point requires MATLAB and WLAN Toolbox; no radio hardware is needed.
 
-{% include toc title="On this page" %}
+{% include toc %}
 
 ## 0. OFDM
 Reading materials:
@@ -36,7 +37,7 @@ Key learning points:
 **Checkpoint:** The recovered frequency-domain samples should match the originals to numerical precision. Explain why the CP repeats the end of the symbol rather than adding zeros.
 
 ## 1. Wi-Fi Physical Layer
-<figure class="content-figure content-figure--text-column">
+<figure class="content-figure">
   <img src="/resources/wireless/images/wifi/HTMIMOPERDiagram.png" alt="Wi-Fi system" width="840" height="309" />
   <figcaption>An 802.11n MIMO processing chain, shown for context. Begin with the single-antenna non-HT exercises below before studying its MIMO-specific blocks. Source: <a href="https://uk.mathworks.com/help/wlan/ug/802-11n-packet-error-rate-simulation-for-2x2-tgn-channel.html" title="MATLAB">MATLAB</a></figcaption>
 </figure>
