@@ -26,7 +26,7 @@ Wireless Security
 * [Radio-Frequency Fingerprint Identification](/research/rffi/)
 * [Physical-Layer Authentication](/research/phy-auth/)
 
-Wireless sensing
+Wireless Sensing
 * [Wi-Fi Sensing](/research/wifi-sensing/)
 * [mmWave Radar Sensing](/research/mmwave-radar/)
 
