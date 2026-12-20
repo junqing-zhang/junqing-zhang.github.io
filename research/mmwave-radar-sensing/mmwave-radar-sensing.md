@@ -2,6 +2,7 @@
 layout: page
 title: "mmWave Radar Sensing"
 show_last_updated: true
+date: 2026-12-20
 description: "An overview of mmWave Radar Sensing, including research topics, publications, datasets, resources, and projects."
 permalink: /research/mmwave-radar/
 ---

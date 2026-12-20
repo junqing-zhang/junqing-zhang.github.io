@@ -3,6 +3,7 @@ layout: page
 page_type: reading
 title: "Key Generation from Wireless Channels"
 show_last_updated: true
+date: 2026-12-20
 description: "An overview of Key Generation from Wireless Channels, including research topics, publications, datasets, resources, and projects."
 permalink: /research/keygen/
 ---

@@ -2,6 +2,7 @@
 layout: page
 title: "Radio-Frequency Fingerprint Identification"
 show_last_updated: true
+date: 2026-12-20
 description: "Research on radio-frequency fingerprint identification, including methods, publications, datasets, resources, and projects."
 permalink: /research/rffi/
 ---
