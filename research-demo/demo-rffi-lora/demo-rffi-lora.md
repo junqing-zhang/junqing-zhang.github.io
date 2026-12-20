@@ -1,8 +1,8 @@
 ---
 layout: page
 page_type: reading
+show_last_updated: true
 title: "RFFI LoRa @ University of Liverpool"
-date: 2026-02-26
 permalink: /research-demo/demo-rffi-lora/
 categories:
   - Research

@@ -1,6 +1,7 @@
 ---
 layout: page
 page_type: reading
+show_last_updated: true
 title: "NSF ECCS-EPSRC: SecureID: Towards Secure Device Identification Using Radio Frequency Fingerprints"
 permalink: /funding-and-awards/project-epsrc-2026-secure-id/
 ---

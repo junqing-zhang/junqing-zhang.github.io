@@ -1,6 +1,7 @@
 ---
 layout: page
 page_type: reading
+show_last_updated: true
 title: "LoRaWAN Demonstration"
 permalink: /research-demo/demo-lorawan-fipy/
 ---

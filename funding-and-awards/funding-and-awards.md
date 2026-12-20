@@ -1,6 +1,5 @@
 ---
 layout: page
-date: 2025-09-27
 title: "Funding and Awards"
 permalink: /funding-and-awards/
 description: "Research funding, projects, awards, and travel grants secured by Dr Junqing Zhang."

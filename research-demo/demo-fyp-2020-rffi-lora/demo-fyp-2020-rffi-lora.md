@@ -1,6 +1,7 @@
 ---
 layout: page
 page_type: reading
+show_last_updated: true
 title: "Deep Learning-Based RFF Identification for LoRa"
 permalink: /research-demo/demo-fyp-2020-rffi-lora/
 ---

@@ -1,9 +1,9 @@
 ---
 layout: page
 page_type: reading
+show_last_updated: true
 permalink: /terms/
 title: "Terms and Privacy Policy"
-modified: 2016-06-06
 ---
 
 {% include base_path %}

@@ -1,8 +1,8 @@
 ---
 layout: page
 page_type: reading
+show_last_updated: true
 title: "Wi-Fi Key Generation Demonstration Using WARP @ University of Liverpool"
-date: 2020-10-22
 permalink: /research-demo/demo-keygen-warp/
 categories:
   - Research

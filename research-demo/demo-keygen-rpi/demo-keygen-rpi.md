@@ -1,8 +1,8 @@
 ---
 layout: page
 page_type: reading
+show_last_updated: true
 title: "Wi-Fi Key Generation Demonstration Using Raspberry Pi @ University of Liverpool"
-date: 2021-12-24
 permalink: /research-demo/demo-keygen-rpi/
 categories:
   - Research

@@ -1,8 +1,8 @@
 ---
 layout: page
 page_type: reading
+show_last_updated: true
 title: "Wi-Fi RFFI @ University of Liverpool"
-date: 2025-04-11
 permalink: /research-demo/demo-wifi-rffi/
 categories:
   - Research

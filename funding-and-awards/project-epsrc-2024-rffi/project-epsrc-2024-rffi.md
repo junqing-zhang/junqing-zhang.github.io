@@ -1,7 +1,7 @@
 ---
 layout: page
 page_type: reading
-date: 2025-09-10
+show_last_updated: true
 title: "Securing Spectrum Connectivity: Over-the-Air Authentication Using Radio Frequency Fingerprinting"
 permalink: /funding-and-awards/project-epsrc-2024-rffi/
 ---

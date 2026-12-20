@@ -1,8 +1,8 @@
 ---
 layout: page
 page_type: reading
+show_last_updated: true
 title: 'How to Write a (Good) Paper'
-date: 2020-08-28
 permalink: /resources/misc/writing-good-papers/
 categories:
   - Resources  

@@ -1,6 +1,7 @@
 ---
 layout: page
 page_type: reading
+show_last_updated: true
 title: "Skies with Safety: Distributed Identification of Unmanned Aerial Vehicles Using RF Hardware Fingerprints"
 permalink: /funding-and-awards/project-rs-2023-uav-rffi/
 ---
