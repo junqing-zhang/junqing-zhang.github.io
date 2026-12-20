@@ -1,0 +1,9 @@
+<div class="research-card"{% if include.legacy_id %} id="{{ include.legacy_id }}"{% endif %}>
+  <img class="research-thumb" src="{{ include.image | relative_url }}" alt="{{ include.alt | escape }}"
+       width="{{ include.width }}" height="{{ include.height }}"{% unless include.eager %} loading="lazy"{% endunless %}>
+  <div class="research-body">
+    <h3 class="research-title" id="{{ include.id }}">{{ include.title | escape }}</h3>
+    <p class="research-desc">{{ include.description | escape }}</p>
+    <a class="research-card-link" href="{{ include.url | relative_url }}"{% unless include.action %} aria-label="Explore Research: {{ include.title | escape }}"{% endunless %}>{{ include.action | default: "Explore Research" }} <span aria-hidden="true">&rarr;</span></a>
+  </div>
+</div>
