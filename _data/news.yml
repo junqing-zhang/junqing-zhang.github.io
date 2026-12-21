@@ -6,6 +6,10 @@
 
 # In about.md {% include news-list.html limit=5 %}
 
+- date: "2026-12-01"
+  text: >-
+    Senhao Gao has passed his PhD viva with minor corrections. Congratulations to Dr Gao!
+
 - date: "2026-11-14"
   text: >-
     Our paper “[Open-Set Radio Frequency Fingerprint Identification With Feature Fusion and Vision Transformer](https://doi.org/10.1109/TMC.2026.3756474)”
@@ -62,7 +66,9 @@
     has been accepted for publication in *IEEE Transactions on Information Forensics and Security*.
     Congratulations to Yijia Guo!
 
-
+- date: "2026-01-08"
+  text: >-
+    Yijia Guo has passed her PhD viva with minor corrections. Congratulations to Dr Guo!
 
 
 - date: "2025-12-12"
@@ -94,9 +100,17 @@
   text: >-
     Our EPSRC-funded UK–Germany collaborative research project with Ruhr University Bochum has commenced.
 
+- date: "2025-08-18"
+  text: >-
+    Jie Ma has passed her PhD viva with minor corrections. Congratulations to Dr Ma!
+
 - date: "2025-03-24"
   text: >-
     Our paper on noise-robust radio frequency fingerprint identification using diffusion models received the IEEE WCNC 2025 Best Workshop Paper Award.
+
+- date: "2024-07-02"
+  text: >-
+    Guolin Yin has passed his PhD viva with minor corrections. Congratulations to Dr Yin!
 
 - date: "2023-11-03"
   text: >-
@@ -105,6 +119,9 @@
     Congratulations to Chen Chen!
     [Read the preprint on arXiv](https://arxiv.org/abs/2305.00043){:target="_blank"}.
 
+- date: "2023-04-25"
+  text: >-
+    Guanxiong Shen has passed his PhD viva with minor corrections. Congratulations to Dr Shen!
 
 - date: "2022-01-23"
   text: >-
@@ -173,13 +190,13 @@
   text: >-
     Our paper “[Key Generation for Internet of Things: A Contemporary Survey](https://doi.org/10.1145/3429740)”
     has been accepted for publication in *ACM Computing Surveys*.
-    Congratulations to Weitao Xu of City University of Hong Kong!
+    Congratulations to Weitao Xu!
 
 - date: "2020-09-14"
   text: >-
     Our paper “[Sum Secret Key Rate Maximization for TDD Multi-User Massive MIMO Wireless Networks](https://doi.org/10.1109/tifs.2020.3026466)”
     has been accepted for publication in *IEEE Transactions on Information Forensics and Security*.
-    Congratulations to Guyue Li of Southeast University!
+    Congratulations to Guyue Li!
 
 
 - date: "2020-07-29"
@@ -197,4 +214,4 @@
 
 - date: "2019-03-26"
   text: >-
-    We have been awarded a seed grant, Royal Society Research Grants, "_Classifying Wireless Siblings of the LoRa Family, Radio Frequency Fingerprint Identification using Deep Learning_", £19k. Check more details [External resource](https://junqing-zhang.github.io/project-rffi-lora/){:target="_blank"}
+    We have been awarded a seed grant, Royal Society Research Grants, "[Classifying Wireless Siblings of the LoRa Family, Radio Frequency Fingerprint Identification using Deep Learning](/funding-and-awards/project-rs-2019-rffi-lora/)", £19k. 
