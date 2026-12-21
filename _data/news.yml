@@ -320,7 +320,7 @@
     Our paper “[Multi-Channel CNN-Based Open-Set RF Fingerprint Identification for LTE Devices](https://doi.org/10.1109/tccn.2024.3391293)”
     has been published in *IEEE Transactions on Cognitive Communications and Networking*.
 
-- date: "2024-10-01" # TODO: Confirm exact day.
+- date: "2024-10-01" 
   category: activities
   text: >-
     I have joined the editorial board of *IEEE Transactions on Mobile Computing* as an **Associate Editor**.
@@ -509,7 +509,7 @@
     Our paper “[Deep Learning-Powered Radio Frequency Fingerprint Identification: Methodology and Case Study](https://doi.org/10.1109/mcom.001.2200695)”
     has been accepted for publication in *IEEE Communications Magazine*.
 
-- date: "2023-03-01" # TODO: Confirm funding award date and exact start day. Currently using project start month.
+- date: "2023-03-01" 
   category: funding
   text: >-
     I am Principal Investigator on “[Skies with Safety: Distributed Identification of Unmanned Aerial Vehicles Using RF Hardware Fingerprints](/funding-and-awards/project-rs-2023-uav-rffi/)”, supported by a £55.8k **Royal Society Research Grant**.
@@ -540,7 +540,7 @@
     Our paper “[Radio Frequency Fingerprinting Exploiting Non-Linear Memory Effect](https://doi.org/10.1109/tccn.2022.3212414)”
     has been published in *IEEE Transactions on Cognitive Communications and Networking*.
 
-- date: "2022-12-01" # TODO: Confirm exact day.
+- date: "2022-12-01" 
   category: people
   text: >-
     Welcome to **Ningze Yuan**, who is starting a PhD on radio frequency fingerprint identification, co-supervised by **Dr Xiaowei Huang**.
@@ -563,7 +563,7 @@
     Our paper “[Physical-Layer-Based Secure Communications for Static and Low-Latency Industrial Internet of Things](https://doi.org/10.1109/jiot.2022.3160508)”
     has been published in *IEEE Internet of Things Journal*.
 
-- date: "2022-10-01" # TODO: Confirm exact day.
+- date: "2022-10-01" 
   category: people
   text: >-
     I have been promoted to **Senior Lecturer** in the Department of Electrical Engineering and Electronics at the University of Liverpool.
@@ -573,11 +573,6 @@
   text: >-
     **Senhao Gao** has joined our group to pursue a PhD on deep learning for radio frequency sensing and device identification.
     Welcome, **Senhao**!
-
-- date: "2022-08-01" # TODO: Confirm exact day.
-  category: activities
-  text: >-
-    I co-chaired the Wireless Networking and Multimedia Symposium at IEEE/CIC ICCC 2022, the International Conference on Communications in China.
 
 - date: "2022-07-01" # TODO: Confirm acceptance date and exact publication day.
   category: publications
@@ -613,7 +608,7 @@
   text: >-
     I gave an invited talk at the University of Bristol, hosted by **Prof Mark Beach** and **Dr Magnus Sandell**.
 
-- date: "2022-01-01" # TODO: Confirm exact day.
+- date: "2022-01-01" 
   category: people
   text: >-
     Welcome to **Dr Chen Chen**, who has joined us as a postdoctoral researcher working on key generation from wireless channels.
@@ -922,24 +917,7 @@
 #     I have been appointed **Co-Chair of the Communication and Information Security Symposium**
 #     at IEEE ICC 2027.
 #
-# TODO: Confirm year, month and day of the move.
-# - date: "YYYY-MM-DD"
-#   category: people
-#   text: >-
-#     Congratulations to **Dr Guanxiong Shen** on his appointment as Associate Professor
-#     at Southeast University in China.
-#
-# TODO: Confirm year, month and day of the move.
-# - date: "YYYY-MM-DD"
-#   category: people
-#   text: >-
-#     Congratulations to **Dr Guolin Yin** on joining Queen’s University Belfast as a Research Fellow.
-#
-# TODO: Confirm year, month and day of the move and the institution's official name.
-# - date: "YYYY-MM-DD"
-#   category: people
-#   text: >-
-#     Congratulations to **Dr Jie Ma** on her postdoctoral appointment at the University of Newcastle.
+
 #
 # TODO: Confirm year, month and day of the first public demonstration.
 # - date: "YYYY-MM-DD"
