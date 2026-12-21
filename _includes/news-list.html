@@ -5,12 +5,19 @@
   {% for entry in news limit: news_limit %}
     {% assign year = entry.date | date: "%Y" %}
     {% if include.group_by_year and year != previous_year %}
+      {% unless forloop.first %}</section>{% endunless %}
+<section data-news-year="{{ year }}" aria-labelledby="news-{{ year }}">
 <h2 id="news-{{ year }}">{{ year }}</h2>
       {% assign previous_year = year %}
     {% endif %}
-<div class="news-entry">
+<div class="news-entry"{% if include.show_categories %} data-category="{{ entry.category | escape }}"{% endif %}>
   <time datetime="{{ entry.date | escape }}">{{ entry.date | date: "%b %Y" }}</time>
+  {% if include.show_categories %}
+    {% assign category = site.data.news_categories | where: "id", entry.category | first %}
+    {% if entry.category and category %}<span class="news-badge">{{ category.label | escape }}</span>{% endif %}
+  {% endif %}
   <div>{{ entry.text | markdownify }}</div>
 </div>
   {% endfor %}
+  {% if include.group_by_year %}</section>{% endif %}
 {% endif %}

@@ -1,0 +1,18 @@
+# News categories.
+# The order below determines the display order
+# of the category filters on the news archive page.
+
+- id: publications
+  label: Publications
+
+- id: funding
+  label: Funding
+
+- id: research
+  label: Research
+
+- id: people
+  label: People
+
+- id: activities
+  label: Activities
