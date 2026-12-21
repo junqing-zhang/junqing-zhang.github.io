@@ -7,10 +7,14 @@
 
 # In about.md {% include news-list.html limit=5 %}
 
+# ============================================================
+# 2026
+# ============================================================
+
 - date: "2026-12-01"
   category: people
   text: >-
-    Senhao Gao has passed his PhD viva with minor corrections. Congratulations to Dr Gao!
+    **Senhao Gao** has passed his PhD viva with minor corrections. Congratulations to Dr Gao!
 
 - date: "2026-11-14"
   category: publications
@@ -26,6 +30,12 @@
     has been accepted for publication in *IEEE Transactions on Mobile Computing*.
     Congratulations to Guolin Yin!
 
+- date: "2026-12-11" 
+  category: funding
+  text: >-
+    I have joined the [Hub for All Spectrum Connectivity (HASC)](/funding-and-awards/project-epsrc-2026-hasc/) as a **Co-Investigator**.
+    EPSRC has awarded £17.5 million to the consortium. See the [announcement](https://allspectrumhub.org/2026/12/11/hasc-awarded-17-5m-in-new-funding/).
+
 - date: "2026-09-22"
   category: publications
   text: >-
@@ -33,12 +43,32 @@
     has been accepted for publication in *IEEE Transactions on Mobile Computing*.
     Congratulations to Guanxiong Shen!
 
+- date: "2026-09-16"
+  category: activities
+  text: >-
+    I delivered an [IEEE Signal Processing Society webinar](https://signalprocessingsociety.org/events/sps-webinar-radio-frequency-fingerprint-identification-narrowband-systems-modelling-and) on “Radio Frequency Fingerprint Identification for Narrowband Systems, Modelling and Classification”.
+
+- date: "2026-09-01" 
+  category: people
+  text: >-
+    Welcome to **Yixuan Wu**, who has joined our research group at the University of Liverpool as a PhD student co-supervised by **Dr Huynh Nguyen**.
+
+- date: "2026-09-01" 
+  category: people
+  text: >-
+    We welcome **Weiyang Li**, a visiting PhD student from Chongqing University, China, who is spending six months with our group in Liverpool.
+
 - date: "2026-08-19"
   category: publications
   text: >-
     Our paper “[Quantum-Assisted Memory-Efficient Training for Parameter-Intensive Wi-Fi-Based Human Activity Recognition](https://doi.org/10.1109/TNSE.2026.3725484)”
     has been accepted for publication in *IEEE Transactions on Network Science and Engineering*.
     Congratulations to To Truong An!
+
+- date: "2026-08-07" 
+  category: activities
+  text: >-
+    I co-chaired the fourth Workshop on Physical Layer Security for Wireless Communications at IEEE/CIC ICCC 2026.
 
 - date: "2026-07-07"
   category: publications
@@ -59,10 +89,20 @@
   text: >-
     I have been promoted to Reader (Associate Professor) at the University of Liverpool.
 
+- date: "2026-05-28"
+  category: activities
+  text: >-
+    I co-chaired the fifth Workshop on Machine Learning and Deep Learning for Wireless Security at IEEE ICC 2026.
+
+- date: "2026-05-19" 
+  category: activities
+  text: >-
+    I delivered a tutorial on physical layer security as part of the [COST Action 6G-PHYSEC training programme](https://6gphysec.org/training-schools/).
+
 - date: "2026-03-05"
   category: research
   text: >-
-    We demonstrated our Wi-Fi radio frequency fingerprint identification system at Mobile World Congress 2026 in Barcelona, Spain.
+    We demonstrated our Wi-Fi radio frequency fingerprint identification system at Mobile World Congress (MWC) 2026 in Barcelona, Spain.
 
 - date: "2026-03-01"
   category: funding
@@ -70,6 +110,11 @@
     Our EPSRC–NSF collaborative research project with
     Rice University on Wi-Fi radio frequency fingerprint
     identification has commenced.
+
+- date: "2026-03-01"
+  category: people
+  text: >-
+    Welcome back to **Dr Yijia Guo**, who has joined our group as a postdoctoral researcher working on radio frequency fingerprint identification.
 
 - date: "2026-01-29"
   category: publications
@@ -81,8 +126,12 @@
 - date: "2026-01-08"
   category: people
   text: >-
-    Yijia Guo has passed her PhD viva with minor corrections. Congratulations to Dr Guo!
+    **Yijia Guo** has passed her PhD viva with minor corrections. Congratulations to Dr Guo!
 
+
+# ============================================================
+# 2025
+# ============================================================
 
 - date: "2025-12-12"
   category: publications
@@ -113,25 +162,272 @@
     has been accepted for publication in *IEEE Transactions on Mobile Computing*.
     Congratulations to Tianya Zhao!
 
+
+
+- date: "2025-10-31" 
+  category: funding
+  text: >-
+    Our **EPSRC Federated Telecoms Hubs** proof-of-concept project “Securing Wi-Fi Connectivity by Radio Frequency Fingerprints” with Queen’s University Belfast has begun.
+    I am Principal Investigator, with £74k allocated to Liverpool from the £110k total award.
+
+- date: "2025-10-30"
+  category: publications
+  text: >-
+    Our paper “[Toward Channel-Robust and Receiver-Independent Radio Frequency Fingerprint Identification](https://doi.org/10.1109/tifs.2025.3630316)”
+    has been accepted for publication in *IEEE Transactions on Information Forensics and Security*.
+
+- date: "2025-10-07"
+  category: publications
+  text: >-
+    Our paper “[Polar-Domain Multi-User Key Generation in Near-Field Communications](https://doi.org/10.1109/tifs.2025.3622317)”
+    has been published in *IEEE Transactions on Information Forensics and Security*.
+
 - date: "2025-10-01"
   category: funding
   text: >-
     Our EPSRC-funded UK–Germany collaborative research project with Ruhr University Bochum has commenced.
 
+- date: "2025-10-01" 
+  category: people
+  text: >-
+    **Dr Jie Ma** has joined us as a postdoctoral researcher to continue her work on radio frequency fingerprint identification.
+    Welcome back, **Jie**!
+
+- date: "2025-09-18"
+  category: publications
+  text: >-
+    Our paper “[Precoding Design for Key Generation in Extremely Large-Scale MIMO Near-Field Multi-User Systems](https://doi.org/10.1109/tifs.2025.3614468)”
+    has been published in *IEEE Transactions on Information Forensics and Security*.
+
+
+- date: "2025-08-21"
+  category: research
+  text: >-
+    We have shared our [Wi-Fi channel state information dataset](https://doi.org/10.21227/231g-h736) for researchers studying physical layer authentication of mobile devices.
+
+
+
 - date: "2025-08-18"
   category: people
   text: >-
-    Jie Ma has passed her PhD viva with minor corrections. Congratulations to Dr Ma!
+    **Jie Ma** has passed her PhD viva with minor corrections. Congratulations to Dr Ma!
+
+- date: "2025-08-13" 
+  category: publications
+  text: >-
+    Our paper “[Practical Physical Layer Authentication for Mobile Scenarios Using a Synthetic Dataset Enhanced Deep Learning Approach](https://doi.org/10.1109/tifs.2025.3602265)”
+    has been published in *IEEE Transactions on Information Forensics and Security*.
+
+- date: "2025-07-25"
+  category: publications
+  text: >-
+    Our paper “[Multi-User Key Rate Optimization for Near-Field Extremely Large-Scale Antenna Array Communications](https://doi.org/10.1109/tifs.2025.3594198)”
+    has been published in *IEEE Transactions on Information Forensics and Security*.
+
+
+- date: "2025-06-30"
+  category: publications
+  text: >-
+    Our paper “[Channel2Channel: Toward Robust Radio Frequency Fingerprint Extraction and Identification](https://doi.org/10.1109/jsac.2025.3584434)”
+    has been published in *IEEE Journal on Selected Areas in Communications*. Congratulations to Lingnan Xie!
+
+- date: "2025-06-11"
+  category: activities
+  text: >-
+    I delivered an [IEEE Signal Processing Society webinar](https://landing.signalprocessingsociety.org/jun-11-2025) on “Towards Scalable and Channel-Robust Radio Frequency Fingerprint Identification for LoRa”.
+
+- date: "2025-05-14"
+  category: publications
+  text: >-
+    Our paper “[Physical Layer-Based Device Fingerprinting for Wireless Security: From Theory to Practice](https://doi.org/10.1109/tifs.2025.3570118)”
+    has been accepted for publication in *IEEE Transactions on Information Forensics and Security*.
+
+- date: "2025-05-19"
+  category: activities
+  text: >-
+    I co-chaired the third DeepWireless workshop at IEEE INFOCOM 2025 in London, focusing on deep learning for wireless communications, sensing and security.
+
+- date: "2025-04-09"
+  category: activities
+  text: >-
+    I gave an invited talk at the CSIT Doctoral Training Programme Spring School at Queen’s University Belfast, hosted by **Prof Maire O’Neill**.
+
+
+- date: "2025-04-01" 
+  category: people
+  text: >-
+    We welcome **Shuo Wang**, a visiting PhD student from the University of Padova, Italy, who is working with us on radio frequency fingerprint identification.
+
+- date: "2025-03-25"
+  category: publications
+  text: >-
+    Our paper “[Evasion Attacks and Countermeasures in Deep Learning-Based Wi-Fi Gesture Recognition](https://doi.org/10.1109/tmc.2025.3557757)”
+    has been accepted for publication in *IEEE Transactions on Mobile Computing*.
 
 - date: "2025-03-24"
   category: research
   text: >-
     Our paper on noise-robust radio frequency fingerprint identification using diffusion models received the IEEE WCNC 2025 Best Workshop Paper Award.
 
+- date: "2025-03-24"
+  category: activities
+  text: >-
+    I co-chaired the first [Workshop on Physical Layer Security for Wireless Communications](https://sites.google.com/view/pls-workshop) at IEEE WCNC 2025.
+
+- date: "2025-03-03"
+  category: activities
+  text: >-
+    I gave an invited talk to the IEEE ComSoc London and Toronto Sections in Canada, hosted by **Prof Xianbin Wang**.
+
+- date: "2025-01-07"
+  category: publications
+  text: >-
+    Our paper “[Explainable Adversarial Learning Framework on Physical Layer Key Generation Combating Malicious Reconfigurable Intelligent Surface](https://doi.org/10.1109/twc.2025.3531799)”
+    has been published in *IEEE Transactions on Wireless Communications*.
+
+
+
+# ============================================================
+# 2024
+# ============================================================
+- date: "2024-12-06"
+  category: publications
+  text: >-
+    Our paper “[Protocol-Agnostic and Data-Free Backdoor Attacks on Pre-Trained Models in RF Fingerprinting](https://doi.org/10.1109/infocom55648.2025.11044704)”
+    appears in the proceedings of IEEE INFOCOM 2025.
+
+- date: "2024-12-06"
+  category: publications
+  text: >-
+    Our paper “[Towards Robust RF Fingerprint Identification Using Spectral Regrowth and Carrier Frequency Offset](https://doi.org/10.1109/infocom55648.2025.11044651)”
+    appears in the proceedings of IEEE INFOCOM 2025. Congratulations to Lingnan Xie!
+
+- date: "2024-10-30"
+  category: publications
+  text: >-
+    Our paper “[Explanation-Guided Backdoor Attacks Against Model-Agnostic RF Fingerprinting Systems](https://doi.org/10.1109/tmc.2024.3487967)”
+    has been published in *IEEE Transactions on Mobile Computing*.
+
+
+- date: "2024-10-23"
+  category: activities
+  text: >-
+    I gave an invited talk to the IEEE ComSoc and IEEE VTS Portugal Chapter, hosted by **Prof Marco Gomes**.
+
+- date: "2024-10-01" # TODO: Confirm acceptance date and exact publication day.
+  category: publications
+  text: >-
+    Our paper “[Multi-Channel CNN-Based Open-Set RF Fingerprint Identification for LTE Devices](https://doi.org/10.1109/tccn.2024.3391293)”
+    has been published in *IEEE Transactions on Cognitive Communications and Networking*.
+
+- date: "2024-10-01" # TODO: Confirm exact day.
+  category: activities
+  text: >-
+    I have joined the editorial board of *IEEE Transactions on Mobile Computing* as an **Associate Editor**.
+
+- date: "2024-09-30"
+  category: activities
+  text: >-
+    The second [COST Action 6G-PHYSEC Training School](https://6gphysec.org/training-schools/) opened at Linköping University in Sweden.
+    I delivered three tutorials on physical layer security during the two-day school.
+
+- date: "2024-09-14"
+  category: publications
+  text: >-
+    Our paper “[Federated Radio Frequency Fingerprint Identification Powered by Unsupervised Contrastive Learning](https://doi.org/10.1109/tifs.2024.3469820)”
+    has been accepted for publication in *IEEE Transactions on Information Forensics and Security*.
+
+- date: "2024-08-01" # TODO: Confirm acceptance date and exact publication day.
+  category: publications
+  text: >-
+    Our paper “[Hybrid RFF Identification for LTE Using Wavelet Coefficient Graph and Differential Spectrum](https://doi.org/10.1109/tvt.2024.3380671)”
+    has been published in *IEEE Transactions on Vehicular Technology*.
+
 - date: "2024-07-02"
   category: people
   text: >-
-    Guolin Yin has passed his PhD viva with minor corrections. Congratulations to Dr Yin!
+    **Guolin Yin** has passed his PhD viva with minor corrections. Congratulations to Dr Yin!
+
+- date: "2024-07-01" # TODO: Confirm acceptance date and exact publication day.
+  category: publications
+  text: >-
+    Our paper “[Enabling Deep Learning-Based Physical-Layer Secret Key Generation for FDD-OFDM Systems in Multi-Environments](https://doi.org/10.1109/tvt.2024.3367362)”
+    has been published in *IEEE Transactions on Vehicular Technology*.
+
+- date: "2024-07-01" 
+  category: people
+  text: >-
+    Welcome back to **Dr Guolin Yin**, who is continuing with us as a postdoctoral researcher working on radio frequency fingerprint identification for Wi-Fi.
+
+- date: "2024-07-01" 
+  category: activities
+  text: >-
+    I have been appointed **Senior Area Editor** of *IEEE Transactions on Information Forensics and Security*.
+
+- date: "2024-07-01" 
+  category: funding
+  text: >-
+    I am leading “[Securing Spectrum Connectivity: Over-the-Air Authentication Using Radio Frequency Fingerprinting](/funding-and-awards/project-epsrc-2024-rffi/)” as Principal Investigator.
+    The **EPSRC Federated Telecoms Hub 6G Research Partnership Funds** support our collaboration with Heriot-Watt University and Queen’s University Belfast.
+
+
+- date: "2024-05-20" # TODO: Confirm acceptance date. Currently using publication date.
+  category: publications
+  text: >-
+    Our paper “[Explanation-Guided Backdoor Attacks on Model-Agnostic RF Fingerprinting](https://doi.org/10.1109/infocom52122.2024.10621289)”
+    appears in the proceedings of IEEE INFOCOM 2024.
+
+- date: "2024-05-20"
+  category: activities
+  text: >-
+    I co-chaired the second DeepWireless workshop on deep learning for wireless communications, sensing and security at IEEE INFOCOM 2024.
+
+- date: "2024-05-15" # TODO: Confirm acceptance date. Currently using publication date.
+  category: publications
+  text: >-
+    Our paper “[Reconfigurable Intelligent Surface-Assisted Key Generation for Millimeter-Wave Multi-User Systems](https://doi.org/10.1109/tifs.2024.3397037)”
+    has been published in *IEEE Transactions on Information Forensics and Security*.
+
+- date: "2024-04-15" # TODO: Confirm acceptance date. Currently using publication date.
+  category: publications
+  text: >-
+    Our paper “[PUF-Assisted Radio Frequency Fingerprinting Exploiting Power Amplifier Active Load-Pulling](https://doi.org/10.1109/tifs.2024.3389570)”
+    has been published in *IEEE Transactions on Information Forensics and Security*.
+
+- date: "2024-01-01" # TODO: Confirm dataset release month and day. Code was also linked in November 2023.
+  category: research
+  text: >-
+    We have published a [LoRa dataset recorded with multiple receivers](https://doi.org/10.21227/d6vx-r538) to support research on receiver-independent device identification.
+    Our [implementation](https://github.com/gxhen/receiverAgnosticRFFI) is available on GitHub.
+
+- date: "2024-01-01" # TODO: Confirm month and day.
+  category: research
+  text: >-
+    We have made our [LoRa dataset](https://ieee-dataport.org/documents/lorafederatedrffidataset) and [source code](https://github.com/gxhen/federatedRFFI) available for research on federated radio frequency fingerprint identification using unsupervised contrastive learning.
+
+- date: "2024-01-01" # TODO: Confirm month and day.
+  category: research
+  text: >-
+    Our [Wi-Fi dataset for channel-robust radio frequency fingerprint identification](https://doi.org/10.21227/sa73-vc48) is now available through IEEE DataPort.
+
+# ============================================================
+# 2023
+# ============================================================
+
+- date: "2023-12-08"
+  category: activities
+  text: >-
+    I gave an invited talk at City University of Hong Kong, hosted by **Dr Weitao Xu**.
+
+- date: "2023-11-09"
+  category: activities
+  text: >-
+    I gave an invited talk at the University of Padova in Italy, hosted by **Prof Stefano Tomasin**.
+
+- date: "2023-11-07"
+  category: activities
+  text: >-
+    I gave an invited talk at Technische Universität Braunschweig in Germany, hosted by **Prof Eduard Jorswieck**.
 
 - date: "2023-11-03"
   category: publications
@@ -141,10 +437,169 @@
     Congratulations to Chen Chen!
     [Read the preprint on arXiv](https://arxiv.org/abs/2305.00043){:target="_blank"}.
 
+- date: "2023-11-01" # TODO: Confirm exact acceptance day.
+  category: publications
+  text: >-
+    Our paper “[Towards Receiver-Agnostic and Collaborative Radio Frequency Fingerprint Identification](https://doi.org/10.1109/tmc.2023.3340039)”
+    has been accepted for publication in *IEEE Transactions on Mobile Computing*.
+
+- date: "2023-10-01" # TODO: Confirm acceptance date and exact publication day.
+  category: publications
+  text: >-
+    Our paper “[Radio Frequency Fingerprint Identification for Device Authentication in the Internet of Things](https://doi.org/10.1109/mcom.003.2200974)”
+    has been published in *IEEE Communications Magazine*.
+
+- date: "2023-08-22"
+  category: activities
+  text: >-
+    I gave an invited talk at Queen’s University Belfast, hosted by **Dr Chongyan Gu**.
+
+- date: "2023-08-02"
+  category: publications
+  text: >-
+    Our paper “[Radio frequency fingerprint identification for Internet of Things: A survey](https://doi.org/10.1051/sands/2023022)”
+    has been accepted for publication in *Security and Safety*.
+
+- date: "2023-06-28"
+  category: publications
+  text: >-
+    Our paper “[Exploration of transferable deep learning-aided radio frequency fingerprint identification systems](https://doi.org/10.1051/sands/2023019)”
+    has been accepted for publication in *Security and Safety*.
+
+- date: "2023-06-01"
+  category: activities
+  text: >-
+    I co-chaired the [ACM Workshop on Wireless Security and Machine Learning](https://wisec2023.surrey.ac.uk/wiseml2023/) (WiseML 2023) at the University of Surrey in Guildford.
+
+- date: "2023-05-20"
+  category: activities
+  text: >-
+    I co-chaired the first [DeepWireless workshop](https://sites.google.com/view/deepwireless-workshop/) at IEEE INFOCOM 2023, bringing together researchers working on deep learning for wireless communications, sensing and security.
+
+- date: "2023-05-01" # TODO: Confirm exact day.
+  category: activities
+  text: >-
+    I served as **Co-Chair of the Signal Processing for Communications Symposium** at IEEE ICC 2023.
+
 - date: "2023-04-25"
   category: people
   text: >-
-    Guanxiong Shen has passed his PhD viva with minor corrections. Congratulations to Dr Shen!
+    **Guanxiong Shen** has passed his PhD viva with minor corrections. Congratulations to Dr Shen!
+
+- date: "2023-04-15" # TODO: Confirm acceptance date. Currently using publication date.
+  category: publications
+  text: >-
+    Our paper “[Design of a Channel Robust Radio Frequency Fingerprint Identification Scheme](https://doi.org/10.1109/jiot.2022.3228280)”
+    has been published in *IEEE Internet of Things Journal*.
+
+- date: "2023-03-06"
+  category: activities
+  text: >-
+    I gave an invited talk at the University of Bristol, hosted by **Prof Mark Beach**.
+
+- date: "2023-03-01" # TODO: Confirm exact acceptance day.
+  category: publications
+  text: >-
+    Our paper “[Toward Length-Versatile and Noise-Robust Radio Frequency Fingerprint Identification](https://doi.org/10.1109/tifs.2023.3266626)”
+    has been accepted for publication in *IEEE Transactions on Information Forensics and Security*.
+
+- date: "2023-03-01" # TODO: Confirm exact acceptance day.
+  category: publications
+  text: >-
+    Our paper “[Deep Learning-Powered Radio Frequency Fingerprint Identification: Methodology and Case Study](https://doi.org/10.1109/mcom.001.2200695)”
+    has been accepted for publication in *IEEE Communications Magazine*.
+
+- date: "2023-03-01" # TODO: Confirm funding award date and exact start day. Currently using project start month.
+  category: funding
+  text: >-
+    I am Principal Investigator on “[Skies with Safety: Distributed Identification of Unmanned Aerial Vehicles Using RF Hardware Fingerprints](/funding-and-awards/project-rs-2023-uav-rffi/)”, supported by a £55.8k **Royal Society Research Grant**.
+
+- date: "2023-01-01" # TODO: Confirm acceptance date and publication month and day.
+  category: publications
+  text: >-
+    Our paper “[Joint Precoding and Phase Shift Design in Reconfigurable Intelligent Surfaces-Assisted Secret Key Generation](https://doi.org/10.1109/tifs.2023.3268881)”
+    has been published in *IEEE Transactions on Information Forensics and Security*.
+
+- date: "2023-01-01" # TODO: Confirm month and day.
+  category: research
+  text: >-
+    Our [LoRa recordings at different spreading factors](https://ieee-dataport.org/documents/lorarffidatasetdifferentspreadingfactors) and [source code](https://github.com/gxhen/lengthVersatileRFFI) are available for studying how signal length and noise affect radio frequency fingerprint identification.
+
+# ============================================================
+# 2022
+# ============================================================
+
+- date: "2022-12-07"
+  category: research
+  text: >-
+    We have added the pretraining and model code for [FewSense](https://github.com/Guolin-Yin/FewSense), our few-shot learning approach to Wi-Fi sensing across different environments, to GitHub.
+
+- date: "2022-12-01" # TODO: Confirm acceptance date and exact publication day.
+  category: publications
+  text: >-
+    Our paper “[Radio Frequency Fingerprinting Exploiting Non-Linear Memory Effect](https://doi.org/10.1109/tccn.2022.3212414)”
+    has been published in *IEEE Transactions on Cognitive Communications and Networking*.
+
+- date: "2022-12-01" # TODO: Confirm exact day.
+  category: people
+  text: >-
+    Welcome to **Ningze Yuan**, who is starting a PhD on radio frequency fingerprint identification, co-supervised by **Dr Xiaowei Huang**.
+
+- date: "2022-11-01" # TODO: Confirm acceptance date and exact publication day.
+  category: publications
+  text: >-
+    Our paper “[Radio Frequency Fingerprints vs. Physical Unclonable Functions - Are They Twins, Competitors, or Allies?](https://doi.org/10.1109/mnet.107.2100372)”
+    has been published in *IEEE Network*.
+
+- date: "2022-11-01" # TODO: Confirm exact acceptance day.
+  category: publications
+  text: >-
+    Our paper “[FewSense, Towards a Scalable and Cross-Domain Wi-Fi Sensing System Using Few-Shot Learning](https://doi.org/10.1109/tmc.2022.3221902)”
+    has been accepted for publication in *IEEE Transactions on Mobile Computing*.
+
+- date: "2022-10-01" # TODO: Confirm acceptance date. Currently using publication date.
+  category: publications
+  text: >-
+    Our paper “[Physical-Layer-Based Secure Communications for Static and Low-Latency Industrial Internet of Things](https://doi.org/10.1109/jiot.2022.3160508)”
+    has been published in *IEEE Internet of Things Journal*.
+
+- date: "2022-10-01" # TODO: Confirm exact day.
+  category: people
+  text: >-
+    I have been promoted to **Senior Lecturer** in the Department of Electrical Engineering and Electronics at the University of Liverpool.
+
+- date: "2022-09-01" # TODO: Confirm exact day.
+  category: people
+  text: >-
+    **Senhao Gao** has joined our group to pursue a PhD on deep learning for radio frequency sensing and device identification.
+    Welcome, **Senhao**!
+
+- date: "2022-08-01" # TODO: Confirm exact day.
+  category: activities
+  text: >-
+    I co-chaired the Wireless Networking and Multimedia Symposium at IEEE/CIC ICCC 2022, the International Conference on Communications in China.
+
+- date: "2022-07-01" # TODO: Confirm acceptance date and exact publication day.
+  category: publications
+  text: >-
+    Our paper “[A channel perceiving attack and the countermeasure on long-range IoT physical layer key generation](https://doi.org/10.1016/j.comcom.2022.04.027)”
+    has been published in *Computer Communications*.
+
+- date: "2022-06-10"
+  category: activities
+  text: >-
+    I gave an invited talk at Southeast University in China, hosted by **Dr Guyue Li**.
+
+- date: "2022-05-24"
+  category: activities
+  text: >-
+    I gave an invited talk at Xidian University in China, hosted by **Dr Shun Zhang**.
+
+- date: "2022-04-19" # TODO: Confirm acceptance date. Currently using publication date.
+  category: publications
+  text: >-
+    Our paper “[LoRaWAN Physical Layer-Based Attacks and Countermeasures, A Review](https://doi.org/10.3390/s22093127)”
+    has been published in *Sensors*.
 
 - date: "2022-01-23"
   category: publications
@@ -152,6 +607,25 @@
     Our paper “[Towards Scalable and Channel-Robust Radio Frequency Fingerprint Identification for LoRa](https://doi.org/10.1109/tifs.2022.3152404)”
     has been accepted for publication in *IEEE Transactions on Information Forensics and Security*.
     Congratulations to Guanxiong Shen!
+
+- date: "2022-01-10"
+  category: activities
+  text: >-
+    I gave an invited talk at the University of Bristol, hosted by **Prof Mark Beach** and **Dr Magnus Sandell**.
+
+- date: "2022-01-01" # TODO: Confirm exact day.
+  category: people
+  text: >-
+    Welcome to **Dr Chen Chen**, who has joined us as a postdoctoral researcher working on key generation from wireless channels.
+
+- date: "2022-01-01" # TODO: Confirm month and day.
+  category: research
+  text: >-
+    We have shared our [LoRa radio frequency fingerprint dataset](https://doi.org/10.21227/qqt4-kz19) and [source code](https://github.com/gxhen/LoRa_RFFI) for research on scalable, channel-robust device identification.
+
+# ============================================================
+# 2021
+# ============================================================
 
 - date: "2021-12-03"
   category: publications
@@ -172,6 +646,11 @@
     has been accepted for publication in *IEEE Communications Letters*.
     Congratulations to Tianyu Lu!
 
+- date: "2021-11-01" 
+  category: people
+  text: >-
+    Welcome to **Yijia Guo**, who is beginning a PhD on learning-based physical layer authentication for mobile Wi-Fi devices.
+
 - date: "2021-08-28"
   category: publications
   text: >-
@@ -191,6 +670,12 @@
   category: funding
   text: >-
     My EPSRC New Investigator Award is successful. The project's title is [A New Frontier For Internet of Things Security: Far-Flung Key Generation](https://gow.epsrc.ukri.org/NGBOViewGrant.aspx?GrantRef=EP/V027697/1){:target="_blank"}. We will recruit a two-year postdoc soon.
+
+- date: "2021-07-01" 
+  category: people
+  text: >-
+    **Jie Ma** has joined our group as a PhD student working on device authentication using deep learning and radio frequency fingerprints.
+    Welcome, **Jie**!
 
 - date: "2021-05-27"
   category: publications
@@ -213,6 +698,15 @@
     has been accepted for publication in *IEEE Transactions on Communications*.
     Congratulations to Xintao Huan!
 
+- date: "2021-01-01" 
+  category: research
+  text: >-
+    Congratulations to **Junzhe Ge** on winning **second place in the RISE Student Competition** on hardware and embedded systems security for his [LoRa device identification demonstration](/research-demo/demo-fyp-2020-rffi-lora/).
+
+# ============================================================
+# 2020
+# ============================================================
+
 - date: "2020-12-05"
   category: publications
   text: >-
@@ -234,6 +728,10 @@
     has been accepted for publication in *IEEE Transactions on Information Forensics and Security*.
     Congratulations to Guyue Li!
 
+- date: "2020-09-01" 
+  category: people
+  text: >-
+    Welcome to **Guolin Yin**, who is starting a PhD in our group on the use of deep learning for Wi-Fi sensing.
 
 - date: "2020-07-29"
   category: publications
@@ -242,6 +740,16 @@
     has been accepted for publication in *IEEE Access*.
     Congratulations to my co-authors!
 
+- date: "2020-07-19"
+  category: research
+  text: >-
+    Our [heartbeat key generation demonstration](/research-demo/demo-keygen-heartbeat-ppg/) shows how we use photoplethysmography (PPG) sensors to generate keys from heartbeat measurements.
+
+- date: "2020-06-23"
+  category: publications
+  text: >-
+    Our paper “[Encrypting Wireless Communications on the Fly Using One-Time Pad and Key Generation](https://doi.org/10.1109/jiot.2020.3004451)”
+    has been accepted for publication in *IEEE Internet of Things Journal*.
 
 - date: "2020-06-19"
   category: publications
@@ -250,7 +758,192 @@
     has been accepted for publication in *IEEE Internet of Things Journal*.
     Congratulations to Yuexiu Xing!
 
+- date: "2020-06-01" 
+  category: people
+  text: >-
+    I have been appointed **Lecturer** in the Department of Electrical Engineering and Electronics at the University of Liverpool.
+
+- date: "2020-03-01" # TODO: Confirm acceptance date and exact publication day.
+  category: publications
+  text: >-
+    Our paper “[Experimental Investigation on Wireless Key Generation for Low-Power Wide-Area Networks](https://doi.org/10.1109/jiot.2019.2946919)”
+    has been published in *IEEE Internet of Things Journal*.
+
+- date: "2020-01-01" # TODO: Confirm acceptance date and exact publication day.
+  category: publications
+  text: >-
+    Our paper “[Deep Learning Based RF Fingerprint Identification Using Differential Constellation Trace Figure](https://doi.org/10.1109/tvt.2019.2950670)”
+    has been published in *IEEE Transactions on Vehicular Technology*.
+
+# ============================================================
+# 2019
+# ============================================================
+
+- date: "2019-11-01" 
+  category: people
+  text: >-
+    Welcome to **Guanxiong Shen**, who has joined our group as a PhD student to study deep learning for LoRa radio frequency fingerprint identification.
+
+- date: "2019-10-01" # TODO: Confirm acceptance date and exact publication day.
+  category: publications
+  text: >-
+    Our paper “[Physical Layer Security for the Internet of Things: Authentication and Key Generation](https://doi.org/10.1109/mwc.2019.1800455)”
+    has been published in *IEEE Wireless Communications*.
+
+
+- date: "2019-09-01" # TODO: Confirm acceptance date and exact publication day.
+  category: publications
+  text: >-
+    Our paper “[Design of an Efficient OFDMA-Based Multi-User Key Generation Protocol](https://doi.org/10.1109/tvt.2019.2929362)”
+    has been published in *IEEE Transactions on Vehicular Technology*.
+
+- date: "2019-08-22"
+  category: activities
+  text: >-
+    I gave an invited talk at Southeast University in Nanjing, China, hosted by **Dr Linning Peng**.
+
+
+- date: "2019-08-01" # TODO: Confirm acceptance date and exact publication day.
+  category: publications
+  text: >-
+    Our paper “[Key Generation Based on Large Scale Fading](https://doi.org/10.1109/tvt.2019.2922443)”
+    has been published in *IEEE Transactions on Vehicular Technology*.
+
+- date: "2019-08-01" # TODO: Confirm acceptance date and exact publication day.
+  category: publications
+  text: >-
+    Our paper “[Time-Modulated OFDM Directional Modulation Transmitters](https://doi.org/10.1109/tvt.2019.2924543)”
+    has been published in *IEEE Transactions on Vehicular Technology*.
+
+- date: "2019-07-19"
+  category: activities
+  text: >-
+    I gave an invited talk at Heriot-Watt University, hosted by **Dr Yuan Ding**.
+
+- date: "2019-07-11"
+  category: activities
+  text: >-
+    I gave an invited talk at the H2020 DAWN4IOE Research Workshop at the University of Sheffield, hosted by **Dr Weisi Guo**.
+
+- date: "2019-06-24"
+  category: activities
+  text: >-
+    I gave an invited talk at a joint workshop organised by the University of Liverpool and Xi’an Jiaotong University in Liverpool.
+
+- date: "2019-05-15" # TODO: Confirm acceptance date. Currently using publication date.
+  category: publications
+  text: >-
+    Our paper “[Physical Layer Key Generation in 5G and Beyond Wireless Communications: Challenges and Opportunities](https://doi.org/10.3390/e21050497)”
+    has been published in *Entropy*.
+
 - date: "2019-03-26"
   category: funding
   text: >-
     We have been awarded a seed grant, Royal Society Research Grants, "[Classifying Wireless Siblings of the LoRa Family, Radio Frequency Fingerprint Identification using Deep Learning](/funding-and-awards/project-rs-2019-rffi-lora/)", £19k. 
+
+- date: "2019-03-01" # TODO: Confirm acceptance date. Currently using publication date.
+  category: publications
+  text: >-
+    Our paper “[An Investigation of Using Loop-Back Mechanism for Channel Reciprocity Enhancement in Secret Key Generation](https://doi.org/10.1109/tmc.2018.2842215)”
+    has been published in *IEEE Transactions on Mobile Computing*.
+
+- date: "2019-02-01" # TODO: Confirm acceptance date and exact publication day.
+  category: publications
+  text: >-
+    Our paper “[Design of a Hybrid RF Fingerprint Extraction and Device Classification Scheme](https://doi.org/10.1109/jiot.2018.2838071)”
+    has been published in *IEEE Internet of Things Journal*.
+
+# ============================================================
+# 2018
+# ============================================================
+
+- date: "2018-12-01" # TODO: Confirm acceptance date and exact publication day.
+  category: publications
+  text: >-
+    Our paper “[Constructing Reciprocal Channel Coefficients for Secret Key Generation in FDD Systems](https://doi.org/10.1109/lcomm.2018.2875708)”
+    has been published in *IEEE Communications Letters*.
+
+- date: "2018-12-01" # TODO: Confirm acceptance date and exact publication day.
+  category: publications
+  text: >-
+    Our paper “[Channel-Envelope Differencing Eliminates Secret Key Correlation: LoRa-Based Key Generation in Low Power Wide Area Networks](https://doi.org/10.1109/tvt.2018.2877201)”
+    has been published in *IEEE Transactions on Vehicular Technology*.
+
+- date: "2018-11-01" # TODO: Confirm acceptance date and exact publication day.
+  category: publications
+  text: >-
+    Our paper “[On Radio Frequency Fingerprint Identification for DSSS Systems in Low SNR Scenarios](https://doi.org/10.1109/lcomm.2018.2871454)”
+    has been published in *IEEE Communications Letters*.
+
+- date: "2018-09-04"
+  category: activities
+  text: >-
+    I gave an invited talk at Zhejiang University in China, hosted by **Dr An Liu**.
+
+- date: "2018-07-19"
+  category: activities
+  text: >-
+    I gave an invited talk at the seventh IEEE International Conference on Communications and Electronics in Hue, Vietnam.
+
+- date: "2018-07-14"
+  category: activities
+  text: >-
+    I delivered a tutorial on “Physical Layer Security for Internet of Things” at Hanoi University of Science and Technology in Vietnam.
+
+- date: "2018-07-01" # TODO: Confirm acceptance date and exact publication day.
+  category: publications
+  text: >-
+    Our paper “[High-Agreement Uncorrelated Secret Key Generation Based on Principal Component Analysis Preprocessing](https://doi.org/10.1109/tcomm.2018.2814607)”
+    has been published in *IEEE Transactions on Communications*.
+
+- date: "2018-06-01"
+  category: activities
+  text: >-
+    I gave an invited talk at the University of Warwick, hosted by **Prof Weisi Guo**.
+
+- date: "2018-02-01" 
+  category: people
+  text: >-
+    I have joined the Advanced Networks Research Group at the University of Liverpool as a **Tenure Track Fellow** in the Department of Electrical Engineering and Electronics.
+
+# Pending dates (excluded from the live archive).
+#
+# TODO: Confirm year, month and day of the appointment.
+# - date: "YYYY-MM-DD"
+#   category: activities
+#   text: >-
+#     I have been appointed **Co-Leader of Working Group 5** on experiments and
+#     demonstrations for [COST Action 6G-PHYSEC](https://6gphysec.org/).
+#
+# TODO: Confirm year, month and day of the appointment for the 2027 conference.
+# - date: "YYYY-MM-DD"
+#   category: activities
+#   text: >-
+#     I have been appointed **Co-Chair of the Communication and Information Security Symposium**
+#     at IEEE ICC 2027.
+#
+# TODO: Confirm year, month and day of the move.
+# - date: "YYYY-MM-DD"
+#   category: people
+#   text: >-
+#     Congratulations to **Dr Guanxiong Shen** on his appointment as Associate Professor
+#     at Southeast University in China.
+#
+# TODO: Confirm year, month and day of the move.
+# - date: "YYYY-MM-DD"
+#   category: people
+#   text: >-
+#     Congratulations to **Dr Guolin Yin** on joining Queen’s University Belfast as a Research Fellow.
+#
+# TODO: Confirm year, month and day of the move and the institution's official name.
+# - date: "YYYY-MM-DD"
+#   category: people
+#   text: >-
+#     Congratulations to **Dr Jie Ma** on her postdoctoral appointment at the University of Newcastle.
+#
+# TODO: Confirm year, month and day of the first public demonstration.
+# - date: "YYYY-MM-DD"
+#   category: research
+#   text: >-
+#     Our [LoRa demonstration](/research-demo/demo-rffi-lora/) shows how radio frequency
+#     fingerprints can distinguish between transmitting devices.

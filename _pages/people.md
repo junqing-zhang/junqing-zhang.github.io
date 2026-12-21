@@ -32,7 +32,7 @@ Our research group works on wireless security, physical-layer security, radio-fr
 ## Postdoctoral Researchers
 
 <div class="team-grid" markdown="0">
-{% include person-card.html name="Yijia Guo" title="Dr" role="Postdoctoral Researcher" period="February 2026 – present" topic="Radio-frequency fingerprint identification" %}
+{% include person-card.html name="Yijia Guo" title="Dr" role="Postdoctoral Researcher" period="March 2026 – present" topic="Radio-frequency fingerprint identification" %}
 </div>
 
 ## PhD Students
