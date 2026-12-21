@@ -1,0 +1,25 @@
+.news-entry {
+  display: grid;
+  grid-template-columns: 100px minmax(0, 1fr);
+  column-gap: var(--space-3);
+  align-items: start;
+  overflow-wrap: anywhere;
+
+  & + & { margin-top: var(--space-3); }
+
+  time {
+    color: var(--text-muted);
+    font-weight: 600;
+    white-space: nowrap;
+  }
+
+  p {
+    max-width: none;
+    margin: 0;
+  }
+
+  @media (max-width: 640px) {
+    grid-template-columns: minmax(0, 1fr);
+    row-gap: var(--space-1);
+  }
+}

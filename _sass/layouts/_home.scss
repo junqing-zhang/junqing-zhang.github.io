@@ -32,6 +32,11 @@
   }
 }
 
+.home-content .home-action,
+.home-full-width .home-action {
+  margin: var(--space-4) 0 0;
+}
+
 .home-full-width {
   .home-topics {
     margin: 0;
@@ -39,7 +44,6 @@
     overflow-wrap: anywhere;
   }
 
-  .home-action { margin: var(--space-4) 0 0; }
   .home-resources { margin-top: var(--space-10); }
 }
 

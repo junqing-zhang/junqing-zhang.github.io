@@ -1,0 +1,16 @@
+{% if site.data.news.size > 0 %}
+  {% assign news = site.data.news | sort: "date" | reverse %}
+  {% assign news_limit = include.limit | default: news.size %}
+  {% assign previous_year = "" %}
+  {% for entry in news limit: news_limit %}
+    {% assign year = entry.date | date: "%Y" %}
+    {% if include.group_by_year and year != previous_year %}
+<h2 id="news-{{ year }}">{{ year }}</h2>
+      {% assign previous_year = year %}
+    {% endif %}
+<div class="news-entry">
+  <time datetime="{{ entry.date | escape }}">{{ entry.date | date: "%b %Y" }}</time>
+  <div>{{ entry.text | markdownify }}</div>
+</div>
+  {% endfor %}
+{% endif %}

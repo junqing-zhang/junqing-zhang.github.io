@@ -12,6 +12,14 @@ His research combines wireless communications, signal processing and machine lea
 
 {% include announcements.html %}
 
+{% if site.data.news.size > 0 %}
+<section aria-labelledby="recent-news">
+  <h2 id="recent-news">Recent News</h2>
+  {% include news-list.html limit=5 %}
+  <p class="home-action"><a href="{{ '/news/' | relative_url }}">View All News &rarr;</a></p>
+</section>
+{% endif %}
+
 <!-- home-full-width -->
 
 ## Research Areas
