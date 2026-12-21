@@ -2,17 +2,17 @@
 # The order below determines the display order
 # of the category filters on the news archive page.
 
-- id: publications
-  label: Publications
-
-- id: funding
-  label: Funding
-
 - id: research
   label: Research
 
+- id: publications
+  label: Publications
+
 - id: people
   label: People
+
+- id: funding
+  label: Funding
 
 - id: activities
   label: Activities
