@@ -11,6 +11,14 @@
 # 2026
 # ============================================================
 
+- date: "2026-12-28"
+  category: publications
+  text: >-
+    Our paper “[Open-Set Radio Frequency Fingerprint Identification With Feature Fusion and Vision Transformer](https://doi.org/10.1109/TMC.2026.3756474)”
+    has been accepted for publication in *IEEE Transactions on Mobile Computing*.
+    Congratulations to Jie Ma!
+
+
 - date: "2026-12-01"
   category: people
   text: >-
